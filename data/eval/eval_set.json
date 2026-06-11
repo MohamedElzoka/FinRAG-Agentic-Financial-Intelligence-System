@@ -1,0 +1,17 @@
+[
+  {
+    "query": "What were the main revenue drivers and how did revenue change year over year?",
+    "relevant_sources": ["annual_report_2023.pdf", "earnings_q4_2023.pdf"],
+    "reference_answer": "Revenue increased 12% year-over-year driven by cloud services growth of 18% and enterprise software license growth of 7%, partially offset by a 3% decline in hardware revenue due to component shortages."
+  },
+  {
+    "query": "What are the key financial risks facing the company?",
+    "relevant_sources": ["annual_report_2023.pdf", "10k_filing_2023.pdf"],
+    "reference_answer": "Key risks include intense market competition, regulatory changes in data privacy, customer concentration with top 10 customers at 38% of revenue, and foreign exchange exposure with 42% of revenue from international markets."
+  },
+  {
+    "query": "How is the company allocating its free cash flow?",
+    "relevant_sources": ["cash_flow_statement.pdf"],
+    "reference_answer": "Free cash flow of $580M is allocated primarily to shareholder returns: $180M in dividends and $250M in share repurchases, totaling $430M or approximately 74% of free cash flow returned to shareholders."
+  }
+]

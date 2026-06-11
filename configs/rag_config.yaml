@@ -1,0 +1,23 @@
+chroma:
+  persist_directory: "./chroma_db"
+  collection_name: "financial_docs"
+
+embeddings:
+  model_name: "sentence-transformers/all-MiniLM-L6-v2"
+  device: "cuda"
+  batch_size: 64
+
+chunking:
+  strategy: "semantic"
+  chunk_size: 512
+  chunk_overlap: 64
+  separators: ["\n\n", "\n", ". ", " "]
+
+retrieval:
+  top_k: 5
+  score_threshold: 0.45
+  rerank: true
+
+ingestion:
+  supported_formats: ["pdf", "txt", "docx", "csv"]
+  max_file_size_mb: 50
