@@ -40,7 +40,7 @@ def main():
             output = orchestrator.run(item["question"])
             error = None
         except Exception as exc:  # keep going, record the failure
-            output = {"answer": "", "sources": [], "sub_queries": []}
+            output = {"answer": "", "sources": [], "sub_queries": [], "contexts": []}
             error = f"{type(exc).__name__}: {exc}"
             print(f"  error: {error[:160]}")
         results.append(
@@ -49,6 +49,7 @@ def main():
                 "answer": output.get("answer", ""),
                 "sources": output.get("sources", []),
                 "sub_queries": output.get("sub_queries", []),
+                "contexts": output.get("contexts", []),
                 "error": error,
                 "seconds": round(time.time() - started, 1),
             }
