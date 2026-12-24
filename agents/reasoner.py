@@ -6,6 +6,14 @@ import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline
 from peft import PeftModel
 
+# Inference backends:
+#   "local"  - the fine-tuned QLoRA adapter on top of the base LLaMA 3 weights,
+#              as the project was built (needs a GPU and the weights).
+#   "hosted" - any OpenAI-compatible chat endpoint, used to run the same agent
+#              pipeline without local weights (set LLM_BACKEND=hosted).
+DEFAULT_HOSTED_BASE_URL = "https://api.groq.com/openai/v1"
+DEFAULT_HOSTED_MODEL = "openai/gpt-oss-120b"
+
 logger = logging.getLogger(__name__)
 
 REASONING_PROMPT = """You are a professional financial analyst with deep expertise in interpreting financial documents, earnings reports, and market data.
@@ -26,12 +34,33 @@ class FinancialReasonerAgent:
         model_path: Optional[str] = None,
         base_model: Optional[str] = None,
         device: str = "auto",
+        backend: Optional[str] = None,
+        hosted_model: Optional[str] = None,
     ):
         self.model_path = model_path or os.getenv("MODEL_PATH", "./models/finetuned")
         self.base_model = base_model or os.getenv("BASE_MODEL", "meta-llama/Meta-Llama-3-8B-Instruct")
         self.device = device
+        self.backend = (backend or os.getenv("LLM_BACKEND", "local")).lower()
+        self.hosted_model = hosted_model or os.getenv("HOSTED_MODEL", DEFAULT_HOSTED_MODEL)
         self.pipe = None
-        self._load_model()
+        self.client = None
+        if self.backend == "hosted":
+            self._load_hosted_client()
+        else:
+            self._load_model()
+
+    def _load_hosted_client(self):
+        """Point the reasoner at an OpenAI-compatible endpoint instead of local weights."""
+        from openai import OpenAI
+
+        base_url = os.getenv("LLM_BASE_URL", DEFAULT_HOSTED_BASE_URL)
+        api_key = os.getenv("GROQ_API_KEY") or os.getenv("OPENAI_API_KEY")
+        if not api_key:
+            raise RuntimeError(
+                "LLM_BACKEND=hosted needs GROQ_API_KEY or OPENAI_API_KEY to be set."
+            )
+        self.client = OpenAI(api_key=api_key, base_url=base_url)
+        logger.info(f"Reasoner using hosted model {self.hosted_model} at {base_url}")
 
     def _load_model(self):
         logger.info(f"Loading tokenizer from {self.base_model}")
@@ -81,9 +110,21 @@ class FinancialReasonerAgent:
         context_text = self._format_contexts(contexts, max_context_chars)
         prompt = REASONING_PROMPT.format(context=context_text, query=query)
 
+        if self.backend == "hosted":
+            return self._reason_hosted(prompt)
+
         output = self.pipe(prompt)[0]["generated_text"]
         response = output[len(prompt):].strip()
         return response
+
+    def _reason_hosted(self, prompt: str, max_new_tokens: int = 1024) -> str:
+        response = self.client.chat.completions.create(
+            model=self.hosted_model,
+            messages=[{"role": "user", "content": prompt}],
+            temperature=0.1,
+            max_tokens=max_new_tokens,
+        )
+        return (response.choices[0].message.content or "").strip()
 
     def _format_contexts(self, contexts: List[Dict], max_chars: int) -> str:
         parts = []
