@@ -10,8 +10,9 @@ import docx
 import chromadb
 from chromadb.config import Settings
 from sentence_transformers import SentenceTransformer
-from langchain_text_splitters import RecursiveCharacterTextSplitter
 from tqdm import tqdm
+
+from rag.chunker import chunk_document
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s | %(levelname)s | %(message)s")
 logger = logging.getLogger(__name__)
@@ -49,23 +50,27 @@ def load_document(file_path: str) -> str:
     return extractors[ext](file_path)
 
 
-def chunk_documents(text: str, config: Dict) -> List[str]:
-    splitter = RecursiveCharacterTextSplitter(
-        chunk_size=config["chunking"]["chunk_size"],
-        chunk_overlap=config["chunking"]["chunk_overlap"],
-        separators=config["chunking"]["separators"],
-    )
-    return splitter.split_text(text)
+def chunk_documents(text: str, config: Dict) -> List[Dict[str, Any]]:
+    """Split a document into chunks, keeping statement tables whole.
+
+    Tables are chunked by row so a figure never loses its label; prose is
+    chunked with the configured recursive splitter. See rag/chunker.py.
+    """
+    return chunk_document(text, config)
 
 
-def build_metadata(file_path: str, chunk_index: int, total_chunks: int) -> Dict[str, Any]:
+def build_metadata(file_path: str, chunk: Dict[str, Any]) -> Dict[str, Any]:
     path = Path(file_path)
     return {
         "source": path.name,
         "file_path": str(file_path),
-        "chunk_index": chunk_index,
-        "total_chunks": total_chunks,
+        "chunk_index": chunk["chunk_index"],
+        "total_chunks": chunk["total_chunks"],
         "file_type": path.suffix.lower().lstrip("."),
+        "chunk_type": chunk.get("chunk_type", "prose"),
+        "table_caption": chunk.get("table_caption", ""),
+        "row_start": chunk.get("row_start", -1),
+        "row_end": chunk.get("row_end", -1),
     }
 
 
@@ -110,21 +115,19 @@ def ingest_documents(docs_dir: str, config_path: str = "configs/rag_config.yaml"
                 logger.warning(f"No chunks extracted from {file_path.name}")
                 continue
 
+            chunk_texts = [chunk["text"] for chunk in chunks]
             embeddings = embedder.encode(
-                chunks,
+                chunk_texts,
                 batch_size=config["embeddings"]["batch_size"],
                 show_progress_bar=False,
             ).tolist()
 
             ids = [str(uuid.uuid4()) for _ in chunks]
-            metadatas = [
-                build_metadata(str(file_path), i, len(chunks))
-                for i in range(len(chunks))
-            ]
+            metadatas = [build_metadata(str(file_path), chunk) for chunk in chunks]
 
             collection.add(
                 ids=ids,
-                documents=chunks,
+                documents=chunk_texts,
                 embeddings=embeddings,
                 metadatas=metadatas,
             )
