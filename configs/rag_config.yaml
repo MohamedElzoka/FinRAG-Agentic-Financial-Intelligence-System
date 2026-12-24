@@ -8,10 +8,14 @@ embeddings:
   batch_size: 64
 
 chunking:
-  strategy: "semantic"
+  # table_aware: statement tables are chunked by row with their caption and
+  # column header repeated, prose keeps the recursive splitter.
+  strategy: "table_aware"
   chunk_size: 512
   chunk_overlap: 64
   separators: ["\n\n", "\n", ". ", " "]
+  table_chunk_chars: 1200
+  table_min_rows: 3
 
 retrieval:
   top_k: 5
