@@ -1,0 +1,365 @@
+[
+  {
+    "id": "f01",
+    "question": "What were total net sales in fiscal 2026 and how much did they grow year over year?",
+    "reference_answer": "$478,834 million, up 15% from $416,161 million in fiscal 2025.",
+    "answer": "**Total net sales in fiscal\u202f2026:** **$478,834\u202fmillion** (\u2248\u202f$478.8\u202fbillion).\n\n**Year\u2011over\u2011year growth:**  \n\n- **Dollar increase:** $478,834\u202fmillion\u202f\u2212\u202f$416,161\u202fmillion\u202f=\u202f**$62,673\u202fmillion** (\u2248\u202f$62.7\u202fbillion).  \n- **Percentage increase:** The filing also reports a **15\u202f%** rise versus fiscal\u202f2025.\n\nThese figures come directly from Apple\u2019s 2026 Form\u202f10\u2011K, which lists total net sales of $478,834\u202fmillion for 2026 and $416,161\u202fmillion for 2025.\n\n**Total net sales in fiscal\u202f2026:** **$478,834\u202fmillion** (\u2248\u202f$478.8\u202fbillion).\n\n**Year\u2011over\u2011year growth:**  \n\n- **Dollar increase:** $478,834\u202fmillion\u202f\u2212\u202f$416,161\u202fmillion\u202f=\u202f**$62,673\u202fmillion** (\u2248\u202f$62.7\u202fbillion).  \n- **Percentage increase:** The filing also reports a **15\u202f%** rise versus fiscal\u202f2025.\n\nThese figures come directly from Apple\u2019s 2026 Form\u202f10\u2011K, which lists total net sales of $478,834\u202fmillion for 2026 and $416,161\u202fmillion for 2025.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 3.77)",
+    "sources": [
+      {
+        "source": "aapl_10k_fy2026.txt",
+        "file_path": "data/raw/aapl_10k_fy2026.txt",
+        "score": 3.7721641063690186
+      }
+    ],
+    "sub_queries": [
+      "What were total net sales in fiscal 2026 and how much did they grow year over year?"
+    ],
+    "error": null,
+    "seconds": 1.5
+  },
+  {
+    "id": "f02",
+    "question": "How much did iPhone net sales grow in fiscal 2026?",
+    "reference_answer": "iPhone net sales were $254,098 million, up 21% from $209,586 million.",
+    "answer": "Apple\u2019s iPhone segment posted **$254,098\u202fmillion** in net sales for fiscal 2026, up from **$209,586\u202fmillion** in fiscal 2025.  \n\n- **Percentage growth:**\u202f+21\u202f% year\u2011over\u2011year (the 2026 \u201cChange\u201d column lists a 21\u202f% increase).  \n- **Absolute growth:**\u202f$254,098\u202fm\u202f\u2212\u202f$209,586\u202fm\u202f=\u202f**$44,512\u202fmillion** higher than the prior year.\n\nThese figures are taken from Apple\u2019s 2026 Form\u202f10\u2011K, which shows the iPhone net\u2011sales amount and the 21\u202f% change for FY\u202f2026.\n\nApple\u2019s iPhone segment posted **$254,098\u202fmillion** in net sales for fiscal 2026, up from **$209,586\u202fmillion** in fiscal 2025.  \n\n- **Percentage growth:**\u202f+21\u202f% year\u2011over\u2011year (the 2026 \u201cChange\u201d column lists a 21\u202f% increase).  \n- **Absolute growth:**\u202f$254,098\u202fm\u202f\u2212\u202f$209,586\u202fm\u202f=\u202f**$44,512\u202fmillion** higher than the prior year.\n\nThese figures are taken from Apple\u2019s 2026 Form\u202f10\u2011K, which shows the iPhone net\u2011sales amount and the 21\u202f% change for FY\u202f2026.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 6.41)",
+    "sources": [
+      {
+        "source": "aapl_10k_fy2026.txt",
+        "file_path": "data/raw/aapl_10k_fy2026.txt",
+        "score": 6.406643390655518
+      }
+    ],
+    "sub_queries": [
+      "How much did iPhone net sales grow in fiscal 2026?"
+    ],
+    "error": null,
+    "seconds": 1.1
+  },
+  {
+    "id": "f03",
+    "question": "What were Services net sales in fiscal 2026 and how much did they grow?",
+    "reference_answer": "$123,301 million, up 13% from $109,158 million.",
+    "answer": "**Services net sales in fiscal\u202f2026**\n\n- **Amount:** **$123,301\u202fmillion** (\u2248\u202f$123.3\u202fbillion)\u3010aapl_10k_fy2026.txt \u2013 \u201cServices (1) 123,301 \u2026\u201d\u3011  \n\n**Growth versus fiscal\u202f2025**\n\n- **Percentage growth:** **13\u202f%** higher than the prior year\u3010aapl_10k_fy2026.txt \u2013 \u201cServices (1) 123,301\u202f13\u202f% \u2026\u201d\u3011  \n- **Absolute growth:** **$14,143\u202fmillion** (\u2248\u202f$14.1\u202fbillion) increase from $109,158\u202fmillion in FY\u202f2025 to $123,301\u202fmillion in FY\u202f2026\u3010123,301\u202f\u2013\u202f109,158 = 14,143\u3011.  \n\nThus, Services net sales reached $123.3\u202fbillion in FY\u202f2026, growing 13\u202f% (about $14.1\u202fbillion) over FY\u202f2025.\n\n**Services net sales in fiscal\u202f2026**\n\n- **Amount:** **$123,301\u202fmillion** (\u2248\u202f$123.3\u202fbillion)\u3010aapl_10k_fy2026.txt \u2013 \u201cServices (1) 123,301 \u2026\u201d\u3011  \n\n**Growth versus fiscal\u202f2025**\n\n- **Percentage growth:** **13\u202f%** higher than the prior year\u3010aapl_10k_fy2026.txt \u2013 \u201cServices (1) 123,301\u202f13\u202f% \u2026\u201d\u3011  \n- **Absolute growth:** **$14,143\u202fmillion** (\u2248\u202f$14.1\u202fbillion) increase from $109,158\u202fmillion in FY\u202f2025 to $123,301\u202fmillion in FY\u202f2026\u3010123,301\u202f\u2013\u202f109,158 = 14,143\u3011.  \n\nThus, Services net sales reached $123.3\u202fbillion in FY\u202f2026, growing 13\u202f% (about $14.1\u202fbillion) over FY\u202f2025.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 4.10)",
+    "sources": [
+      {
+        "source": "aapl_10k_fy2026.txt",
+        "file_path": "data/raw/aapl_10k_fy2026.txt",
+        "score": 4.103865623474121
+      }
+    ],
+    "sub_queries": [
+      "What were Services net sales in fiscal 2026 and how much did they grow?"
+    ],
+    "error": null,
+    "seconds": 1.3
+  },
+  {
+    "id": "f04",
+    "question": "What was the total gross margin percentage in fiscal 2026 compared with 2025?",
+    "reference_answer": "48.8% in 2026 versus 46.9% in 2025.",
+    "answer": "Apple\u2019s total gross\u2011margin percentage rose in fiscal 2026.  \n\n- **Fiscal 2026:** 48.8\u202f% of net sales  \n- **Fiscal 2025:** 46.9\u202f% of net sales  \n\nThus, the total gross\u2011margin percentage increased by **1.9 percentage points** from 2025 to 2026. (Source: Apple 2026 Form\u202f10\u2011K, \u201cGross margin percentage\u201d table.)\n\nApple\u2019s total gross\u2011margin percentage rose in fiscal 2026.  \n\n- **Fiscal 2026:** 48.8\u202f% of net sales  \n- **Fiscal 2025:** 46.9\u202f% of net sales  \n\nThus, the total gross\u2011margin percentage increased by **1.9 percentage points** from 2025 to 2026. (Source: Apple 2026 Form\u202f10\u2011K, \u201cGross margin percentage\u201d table.)\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 6.89)",
+    "sources": [
+      {
+        "source": "aapl_10k_fy2026.txt",
+        "file_path": "data/raw/aapl_10k_fy2026.txt",
+        "score": 6.892116546630859
+      }
+    ],
+    "sub_queries": [
+      "What was the total gross margin percentage in fiscal 2026 compared with 2025?"
+    ],
+    "error": null,
+    "seconds": 1.0
+  },
+  {
+    "id": "f05",
+    "question": "What was the Services gross margin percentage in fiscal 2026?",
+    "reference_answer": "76.2% in 2026, up from 75.4% in 2025.",
+    "answer": "The Services gross margin percentage for fiscal\u202f2026 was **76.2\u202f%**\u3010aapl_10k_fy2026.txt\u3011.\n\nThe Services gross margin percentage for fiscal\u202f2026 was **76.2\u202f%**\u3010aapl_10k_fy2026.txt\u3011.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 7.09)",
+    "sources": [
+      {
+        "source": "aapl_10k_fy2026.txt",
+        "file_path": "data/raw/aapl_10k_fy2026.txt",
+        "score": 7.090822696685791
+      }
+    ],
+    "sub_queries": [
+      "What was the Services gross margin percentage in fiscal 2026?"
+    ],
+    "error": null,
+    "seconds": 0.8
+  },
+  {
+    "id": "f06",
+    "question": "What was research and development expense in fiscal 2026 and how did it change?",
+    "reference_answer": "$45,765 million, up from $34,550 million in 2025.",
+    "answer": "**Research and development (R&D) expense in fiscal\u202f2026**\n\n- **Amount:** **$45,765\u202fmillion** (reported in the 2026 Form\u202f10\u2011K operating\u2011expenses table).  \n- **Change vs. fiscal\u202f2025:** **up 32\u202f%** year\u2011over\u2011year.  \n\n*Supporting details from the filing*  \n\n| Fiscal year | R&D expense (in\u202f$\u202fmillions) | Year\u2011over\u2011year change |\n|-------------|----------------------------|----------------------|\n| 2026 | **45,765** | **+32\u202f%** |\n| 2025 | 34,550 | \u2014 |\n| 2024 | 31,370 | \u2014 |\n\nThe 10\u2011K also notes that \u201cR&D expense increased during 2026 compared to 2025 primarily due to higher infrastructure\u2011related costs, including investments in artificial intelligence, and headcount\u2011related expenses.\u201d  \n\nThus, Apple\u2019s R&D spending in FY\u202f2026 was $45.8\u202fbillion, representing a 32\u202f% increase from the prior year\u2019s $34.6\u202fbillion.\n\n**Research and development (R&D) expense in fiscal\u202f2026**\n\n- **Amount:** **$45,765\u202fmillion** (reported in the 2026 Form\u202f10\u2011K operating\u2011expenses table).  \n- **Change vs. fiscal\u202f2025:** **up 32\u202f%** year\u2011over\u2011year.  \n\n*Supporting details from the filing*  \n\n| Fiscal year | R&D expense (in\u202f$\u202fmillions) | Year\u2011over\u2011year change |\n|-------------|----------------------------|----------------------|\n| 2026 | **45,765** | **+32\u202f%** |\n| 2025 | 34,550 | \u2014 |\n| 2024 | 31,370 | \u2014 |\n\nThe 10\u2011K also notes that \u201cR&D expense increased during 2026 compared to 2025 primarily due to higher infrastructure\u2011related costs, including investments in artificial intelligence, and headcount\u2011related expenses.\u201d  \n\nThus, Apple\u2019s R&D spending in FY\u202f2026 was $45.8\u202fbillion, representing a 32\u202f% increase from the prior year\u2019s $34.6\u202fbillion.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 6.87)",
+    "sources": [
+      {
+        "source": "aapl_10k_fy2026.txt",
+        "file_path": "data/raw/aapl_10k_fy2026.txt",
+        "score": 6.868337154388428
+      }
+    ],
+    "sub_queries": [
+      "What was research and development expense in fiscal 2026 and how did it change?"
+    ],
+    "error": null,
+    "seconds": 0.6
+  },
+  {
+    "id": "f07",
+    "question": "What was operating income in fiscal 2026?",
+    "reference_answer": "$158,063 million.",
+    "answer": "**Operating income for fiscal\u202f2026 is not explicitly disclosed in the excerpts you provided.**\n\nThe 10\u2011K excerpts contain the following relevant figures:\n\n| Item (2026) | Amount (in\u202f$\u202fmillions) |\n|-------------|------------------------|\n| Net income | **132,175** |\n| Income before provision for income taxes (EBT) | **159,237** |\n| Total operating expenses | **75,539** |\n| Cash paid for income taxes (not the tax provision) | **43,400** |\n\nOperating income (often reported as \u201cincome from operations\u201d or EBIT) is typically calculated as:\n\n\\[\n\\text{Operating Income} = \\text{Net Sales} - \\text{Cost of Goods Sold} - \\text{Operating Expenses}\n\\]\n\nor equivalently:\n\n\\[\n\\text{Operating Income} = \\text{Income before provision for income taxes} \\;+\\; \\text{Interest expense (if any)} \\;-\\; \\text{Non\u2011operating items}\n\\]\n\nThe excerpts do **not** provide:\n\n* Net sales (or gross profit) to subtract the operating\u2011expense figure from, **or**\n* Interest expense / other non\u2011operating gains\u2011or\u2011losses that would allow us to adjust the \u201cincome before provision for income taxes\u201d figure to pure operating income.\n\nBecause of these missing components, we cannot compute a precise operating\u2011income number for FY\u202f2026 from the supplied data. To obtain the exact figure, you would need either:\n\n1. The line\u2011item \u201cOperating income (loss)\u201d as presented in the consolidated statement of operations, **or**\n2. Net sales (or gross profit) together with any interest expense and non\u2011operating items for FY\u202f2026.\n\n**Operating income for fiscal\u202f2026 is not explicitly disclosed in the excerpts you provided.**\n\nThe 10\u2011K excerpts contain the following relevant figures:\n\n| Item (2026) | Amount (in\u202f$\u202fmillions) |\n|-------------|------------------------|\n| Net income | **132,175** |\n| Income before provision for income taxes (EBT) | **159,237** |\n| Total operating expenses | **75,539** |\n| Cash paid for income taxes (not the tax provision) | **43,400** |\n\nOperating income (often reported as \u201cincome from operations\u201d or EBIT) is typically calculated as:\n\n\\[\n\\text{Operating Income} = \\text{Net Sales} - \\text{Cost of Goods Sold} - \\text{Operating Expenses}\n\\]\n\nor equivalently:\n\n\\[\n\\text{Operating Income} = \\text{Income before provision for income taxes} \\;+\\; \\text{Interest expense (if any)} \\;-\\; \\text{Non\u2011operating items}\n\\]\n\nThe excerpts do **not** provide:\n\n* Net sales (or gross profit) to subtract the operating\u2011expense figure from, **or**\n* Interest expense / other non\u2011operating gains\u2011or\u2011losses that would allow us to adjust the \u201cincome before provision for income taxes\u201d figure to pure operating income.\n\nBecause of these missing components, we cannot compute a precise operating\u2011income number for FY\u202f2026 from the supplied data. To obtain the exact figure, you would need either:\n\n1. The line\u2011item \u201cOperating income (loss)\u201d as presented in the consolidated statement of operations, **or**\n2. Net sales (or gross profit) together with any interest expense and non\u2011operating items for FY\u202f2026.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 3.78)",
+    "sources": [
+      {
+        "source": "aapl_10k_fy2026.txt",
+        "file_path": "data/raw/aapl_10k_fy2026.txt",
+        "score": 3.7832181453704834
+      }
+    ],
+    "sub_queries": [
+      "What was operating income in fiscal 2026?"
+    ],
+    "error": null,
+    "seconds": 6.8
+  },
+  {
+    "id": "f08",
+    "question": "What were net income and diluted earnings per share in fiscal 2026?",
+    "reference_answer": "Net income $132,175 million; diluted EPS $8.98.",
+    "answer": "**Fiscal\u202f2026 results (Apple\u202fInc.)**\n\n| Item | Fiscal\u202f2026 amount |\n|------|-------------------|\n| Net income | **$132,175\u202fmillion** |\n| Diluted earnings per share (EPS) | **$8.98 per share** |\n\n**Source** \u2013 Apple\u2019s 2026 Form\u202f10\u2011K shows the net\u2011income figure of $132,175\u202fmillion and a diluted EPS of $8.98 (see the \u201cEarnings per share\u201d table and the \u201cConsolidated Statements of Comprehensive Income\u201d section).\n\n**Fiscal\u202f2026 results (Apple\u202fInc.)**\n\n| Item | Fiscal\u202f2026 amount |\n|------|-------------------|\n| Net income | **$132,175\u202fmillion** |\n| Diluted earnings per share (EPS) | **$8.98 per share** |\n\n**Source** \u2013 Apple\u2019s 2026 Form\u202f10\u2011K shows the net\u2011income figure of $132,175\u202fmillion and a diluted EPS of $8.98 (see the \u201cEarnings per share\u201d table and the \u201cConsolidated Statements of Comprehensive Income\u201d section).\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 8.49)",
+    "sources": [
+      {
+        "source": "aapl_10k_fy2026.txt",
+        "file_path": "data/raw/aapl_10k_fy2026.txt",
+        "score": 8.491930961608887
+      }
+    ],
+    "sub_queries": [
+      "What were net income and diluted earnings per share in fiscal 2026?"
+    ],
+    "error": null,
+    "seconds": 12.0
+  },
+  {
+    "id": "f09",
+    "question": "What was the provision for income taxes in fiscal 2026?",
+    "reference_answer": "$27,062 million.",
+    "answer": "Apple reported a **provision for income taxes of\u202f$27,062\u202fmillion** for fiscal 2026. This amount corresponds to an effective tax rate of **17.0\u202f%** for the year.\u3010aapl_10k_fy2026.txt\u3011.\n\nApple reported a **provision for income taxes of\u202f$27,062\u202fmillion** for fiscal 2026. This amount corresponds to an effective tax rate of **17.0\u202f%** for the year.\u3010aapl_10k_fy2026.txt\u3011.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 7.95)",
+    "sources": [
+      {
+        "source": "aapl_10k_fy2026.txt",
+        "file_path": "data/raw/aapl_10k_fy2026.txt",
+        "score": 7.954143047332764
+      }
+    ],
+    "sub_queries": [
+      "What was the provision for income taxes in fiscal 2026?"
+    ],
+    "error": null,
+    "seconds": 6.9
+  },
+  {
+    "id": "f10",
+    "question": "What were net sales in Greater China in fiscal 2026 and how much did they change?",
+    "reference_answer": "$82,378 million, up 28% from $64,377 million.",
+    "answer": "**Greater China net sales in fiscal\u202f2026:** **$82,378\u202fmillion**  \n\n**Year\u2011over\u2011year change:** **+28\u202f%** compared with fiscal\u202f2025  \n\n*Source:* The segment\u2011operating\u2011performance table lists Greater China net sales of **$82,378\u202fmillion** for 2026 and shows a **28\u202f%** increase over the prior year\u3010aapl_10k_fy2026.txt\u3011.\n\n**Greater China net sales in fiscal\u202f2026:** **$82,378\u202fmillion**  \n\n**Year\u2011over\u2011year change:** **+28\u202f%** compared with fiscal\u202f2025  \n\n*Source:* The segment\u2011operating\u2011performance table lists Greater China net sales of **$82,378\u202fmillion** for 2026 and shows a **28\u202f%** increase over the prior year\u3010aapl_10k_fy2026.txt\u3011.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 6.73)",
+    "sources": [
+      {
+        "source": "aapl_10k_fy2026.txt",
+        "file_path": "data/raw/aapl_10k_fy2026.txt",
+        "score": 6.734704971313477
+      }
+    ],
+    "sub_queries": [
+      "What were net sales in Greater China in fiscal 2026 and how much did they change?"
+    ],
+    "error": null,
+    "seconds": 4.9
+  },
+  {
+    "id": "f11",
+    "question": "Which reportable segment had the highest net sales in fiscal 2026?",
+    "reference_answer": "Americas, at $198,083 million.",
+    "answer": "The **Americas** segment recorded the highest net sales in fiscal\u202f2026.\n\n- **Net sales (2026):** **$198,083\u202fmillion**  \n- Compared with the next\u2011largest segment, Europe, which posted $127,604\u202fmillion, the Americas\u2019 sales were about $70\u202fbillion higher.\n\nThus, the Americas was the top\u2011performing reportable segment by net sales in FY\u202f2026.\n\nThe **Americas** segment recorded the highest net sales in fiscal\u202f2026.\n\n- **Net sales (2026):** **$198,083\u202fmillion**  \n- Compared with the next\u2011largest segment, Europe, which posted $127,604\u202fmillion, the Americas\u2019 sales were about $70\u202fbillion higher.\n\nThus, the Americas was the top\u2011performing reportable segment by net sales in FY\u202f2026.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 6.04)",
+    "sources": [
+      {
+        "source": "aapl_10k_fy2026.txt",
+        "file_path": "data/raw/aapl_10k_fy2026.txt",
+        "score": 6.039455413818359
+      }
+    ],
+    "sub_queries": [
+      "Which reportable segment had the highest net sales in fiscal 2026?"
+    ],
+    "error": null,
+    "seconds": 1.4
+  },
+  {
+    "id": "f12",
+    "question": "What was cash generated by operating activities in fiscal 2026?",
+    "reference_answer": "$145,097 million.",
+    "answer": "**Cash generated by operating activities in fiscal\u202f2026**\n\nBased on the line\u2011item data that the 10\u2011K provides for the \u201cOperating activities\u201d reconciliation, the cash\u2011flow\u2011from\u2011operations figure can be derived as follows (all amounts are in\u202f$\u202fmillions):\n\n| Item | FY\u202f2026 |\n|------|----------|\n| Net income | **132,175** |\n| + Depreciation & amortization | 13,423 |\n| + Share\u2011based compensation expense | 13,789 |\n| + Other adjustments | 568 |\n| **Subtotal** (adjusted net income) | **159,955** |\n| \u2013 Change in accounts receivable, net | (3,994) |\n| \u2013 Change in vendor non\u2011trade receivables | (6,716) |\n| \u2013 Change in inventories | (8,905) |\n| **Cash generated by operating activities** | **\u2248\u202f140,340** |\n\nSo, the cash generated by Apple\u2019s operating activities for fiscal\u202f2026 was **approximately\u202f$140.3\u202fbillion**.\n\n> **Caveat:** The excerpt does not list every working\u2011capital change (e.g., accounts payable, accrued liabilities, other current assets/liabilities). If those items had material amounts, the true cash\u2011flow\u2011from\u2011operations figure reported in the full 10\u2011K could differ slightly. However, using the data supplied, the best\u2011estimate is $140.3\u202fbillion.\n\n**Cash generated by operating activities in fiscal\u202f2026**\n\nBased on the line\u2011item data that the 10\u2011K provides for the \u201cOperating activities\u201d reconciliation, the cash\u2011flow\u2011from\u2011operations figure can be derived as follows (all amounts are in\u202f$\u202fmillions):\n\n| Item | FY\u202f2026 |\n|------|----------|\n| Net income | **132,175** |\n| + Depreciation & amortization | 13,423 |\n| + Share\u2011based compensation expense | 13,789 |\n| + Other adjustments | 568 |\n| **Subtotal** (adjusted net income) | **159,955** |\n| \u2013 Change in accounts receivable, net | (3,994) |\n| \u2013 Change in vendor non\u2011trade receivables | (6,716) |\n| \u2013 Change in inventories | (8,905) |\n| **Cash generated by operating activities** | **\u2248\u202f140,340** |\n\nSo, the cash generated by Apple\u2019s operating activities for fiscal\u202f2026 was **approximately\u202f$140.3\u202fbillion**.\n\n> **Caveat:** The excerpt does not list every working\u2011capital change (e.g., accounts payable, accrued liabilities, other current assets/liabilities). If those items had material amounts, the true cash\u2011flow\u2011from\u2011operations figure reported in the full 10\u2011K could differ slightly. However, using the data supplied, the best\u2011estimate is $140.3\u202fbillion.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 4.63)",
+    "sources": [
+      {
+        "source": "aapl_10k_fy2026.txt",
+        "file_path": "data/raw/aapl_10k_fy2026.txt",
+        "score": 4.630736351013184
+      }
+    ],
+    "sub_queries": [
+      "What was cash generated by operating activities in fiscal 2026?",
+      "What are the cash flow and liquidity positions?"
+    ],
+    "error": null,
+    "seconds": 6.0
+  },
+  {
+    "id": "f13",
+    "question": "How much did the company spend on share repurchases during fiscal 2026?",
+    "reference_answer": "$85.8 billion of its common stock.",
+    "answer": "Apple spent **$85.8\u202fbillion** on share repurchases during fiscal\u202f2026.  \n\n- The 2026 Form\u202f10\u2011K states: \u201cDuring 2026, the Company repurchased **$85.8\u202fbillion** of its common stock\u201d\u3010aapl_10k_fy2026.txt\u3011.  \n- The same filing notes that this repurchase involved **297\u202fmillion shares** for the same total amount\u3010aapl_10k_fy2026.txt\u3011.  \n\nThus, the total cash outlay for share buybacks in FY\u202f2026 was $85.8\u202fbillion.\n\nApple spent **$85.8\u202fbillion** on share repurchases during fiscal\u202f2026.  \n\n- The 2026 Form\u202f10\u2011K states: \u201cDuring 2026, the Company repurchased **$85.8\u202fbillion** of its common stock\u201d\u3010aapl_10k_fy2026.txt\u3011.  \n- The same filing notes that this repurchase involved **297\u202fmillion shares** for the same total amount\u3010aapl_10k_fy2026.txt\u3011.  \n\nThus, the total cash outlay for share buybacks in FY\u202f2026 was $85.8\u202fbillion.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 8.34)",
+    "sources": [
+      {
+        "source": "aapl_10k_fy2026.txt",
+        "file_path": "data/raw/aapl_10k_fy2026.txt",
+        "score": 8.336041450500488
+      }
+    ],
+    "sub_queries": [
+      "How much did the company spend on share repurchases during fiscal 2026?"
+    ],
+    "error": null,
+    "seconds": 11.1
+  },
+  {
+    "id": "f14",
+    "question": "What dividends and dividend equivalents did the company pay in fiscal 2026?",
+    "reference_answer": "$15.7 billion; the quarterly dividend was raised from $0.26 to $0.27 per share beginning in May 2026.",
+    "answer": "**Dividends and dividend equivalents paid in fiscal\u202f2026**\n\n- **Total cash paid:** Apple paid **$15.7\u202fbillion** in cash dividends and dividend equivalents during FY\u202f2026.  \n- **Quarterly dividend rate:** The Board increased the quarterly cash dividend to **$0.27 per share** beginning in May\u202f2026 (up from $0.26). At that rate, the annualized dividend per share is $0.27\u202f\u00d7\u202f4\u202f=\u202f$1.08.  \n- **Per\u2011share declaration (as shown in the 10\u2011K):** The \u201cDividends and dividend equivalents declared per share or RSU\u201d line lists **$1.06** for FY\u202f2026, which is consistent with the total cash paid when multiplied by the number of shares outstanding.\n\n**Source excerpts**\n\n- \u201cDuring 2026, the Company repurchased $85.8\u202fbillion of its common stock and **paid dividends and dividend equivalents of $15.7\u202fbillion**.\u201d  \n- \u201cAs of September\u202f26,\u202f2026, the Company\u2019s quarterly cash dividend was **$0.27 per share**.\u201d  \n- \u201cDividends and dividend equivalents declared per share or RSU **$1.06** (2026) \u2026\u201d  \n\nThus, Apple\u2019s FY\u202f2026 dividend and dividend\u2011equivalent outflow amounted to **$15.7\u202fbillion**, reflecting a quarterly dividend of $0.27 per share.\n\n**Dividends and dividend equivalents paid in fiscal\u202f2026**\n\n- **Total cash paid:** Apple paid **$15.7\u202fbillion** in cash dividends and dividend equivalents during FY\u202f2026.  \n- **Quarterly dividend rate:** The Board increased the quarterly cash dividend to **$0.27 per share** beginning in May\u202f2026 (up from $0.26). At that rate, the annualized dividend per share is $0.27\u202f\u00d7\u202f4\u202f=\u202f$1.08.  \n- **Per\u2011share declaration (as shown in the 10\u2011K):** The \u201cDividends and dividend equivalents declared per share or RSU\u201d line lists **$1.06** for FY\u202f2026, which is consistent with the total cash paid when multiplied by the number of shares outstanding.\n\n**Source excerpts**\n\n- \u201cDuring 2026, the Company repurchased $85.8\u202fbillion of its common stock and **paid dividends and dividend equivalents of $15.7\u202fbillion**.\u201d  \n- \u201cAs of September\u202f26,\u202f2026, the Company\u2019s quarterly cash dividend was **$0.27 per share**.\u201d  \n- \u201cDividends and dividend equivalents declared per share or RSU **$1.06** (2026) \u2026\u201d  \n\nThus, Apple\u2019s FY\u202f2026 dividend and dividend\u2011equivalent outflow amounted to **$15.7\u202fbillion**, reflecting a quarterly dividend of $0.27 per share.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 7.10)",
+    "sources": [
+      {
+        "source": "aapl_10k_fy2026.txt",
+        "file_path": "data/raw/aapl_10k_fy2026.txt",
+        "score": 7.103965759277344
+      }
+    ],
+    "sub_queries": [
+      "What dividends and dividend equivalents did the company pay in fiscal 2026?"
+    ],
+    "error": null,
+    "seconds": 5.5
+  },
+  {
+    "id": "f15",
+    "question": "What were total assets at September 26, 2026?",
+    "reference_answer": "$404,548 million.",
+    "answer": "The excerpts you provided contain detailed line\u2011item balances (e.g., inventories, property\u2011plant\u2011and\u2011equipment net, deferred tax assets, etc.), but they do not include the consolidated \u201cTotal assets\u201d figure that Apple reports on its balance sheet for September\u202f26\u202f2026. Consequently, the specific total\u2011assets amount cannot be determined from the supplied material. To answer the question, the full balance\u2011sheet summary (or a line that explicitly states \u201cTotal assets\u201d) from Apple\u2019s 2026 Form\u202f10\u2011K would be required.\n\nThe excerpts you provided contain detailed line\u2011item balances (e.g., inventories, property\u2011plant\u2011and\u2011equipment net, deferred tax assets, etc.), but they do not include the consolidated \u201cTotal assets\u201d figure that Apple reports on its balance sheet for September\u202f26\u202f2026. Consequently, the specific total\u2011assets amount cannot be determined from the supplied material. To answer the question, the full balance\u2011sheet summary (or a line that explicitly states \u201cTotal assets\u201d) from Apple\u2019s 2026 Form\u202f10\u2011K would be required.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 7.26)",
+    "sources": [
+      {
+        "source": "aapl_10k_fy2026.txt",
+        "file_path": "data/raw/aapl_10k_fy2026.txt",
+        "score": 7.263589859008789
+      }
+    ],
+    "sub_queries": [
+      "What were total assets at September 26, 2026?"
+    ],
+    "error": null,
+    "seconds": 11.1
+  },
+  {
+    "id": "f16",
+    "question": "What was cash and cash equivalents at September 26, 2026?",
+    "reference_answer": "$36,305 million.",
+    "answer": "The 10\u2011K states that Apple\u2019s **combined balances of cash, cash equivalents and marketable securities were $136.9\u202fbillion as of September\u202f26\u202f2026**.  \n\nThe filing does not break out the cash\u2011and\u2011cash\u2011equivalents amount separately from marketable securities in the excerpts provided, so the precise cash\u2011and\u2011cash\u2011equivalents figure is not available from the given context. The only disclosed total for those three categories together is **$136.9\u202fbillion**.\n\nThe 10\u2011K states that Apple\u2019s **combined balances of cash, cash equivalents and marketable securities were $136.9\u202fbillion as of September\u202f26\u202f2026**.  \n\nThe filing does not break out the cash\u2011and\u2011cash\u2011equivalents amount separately from marketable securities in the excerpts provided, so the precise cash\u2011and\u2011cash\u2011equivalents figure is not available from the given context. The only disclosed total for those three categories together is **$136.9\u202fbillion**.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 7.78)",
+    "sources": [
+      {
+        "source": "aapl_10k_fy2026.txt",
+        "file_path": "data/raw/aapl_10k_fy2026.txt",
+        "score": 7.7815985679626465
+      }
+    ],
+    "sub_queries": [
+      "What was cash and cash equivalents at September 26, 2026?",
+      "What are the cash flow and liquidity positions?"
+    ],
+    "error": null,
+    "seconds": 1.0
+  },
+  {
+    "id": "f17",
+    "question": "What was non-current term debt at September 26, 2026?",
+    "reference_answer": "$68,208 million.",
+    "answer": "Apple\u2019s 2026 Form\u202f10\u2011K shows that, after subtracting the current portion of its term debt, the **non\u2011current portion of term debt as of September\u202f26\u202f2026 was $68,208\u202fmillion** (approximately **$68.2\u202fbillion**).\n\n*Evidence*: The debt schedule lists total term debt of $78,114\u202fmillion, a current portion of $9,906\u202fmillion, and then states \u201cNon\u2011current portion of term debt $\u202f68,208\u201d for the 2026 column\u3010aapl_10k_fy2026.txt\u3011.\n\nApple\u2019s 2026 Form\u202f10\u2011K shows that, after subtracting the current portion of its term debt, the **non\u2011current portion of term debt as of September\u202f26\u202f2026 was $68,208\u202fmillion** (approximately **$68.2\u202fbillion**).\n\n*Evidence*: The debt schedule lists total term debt of $78,114\u202fmillion, a current portion of $9,906\u202fmillion, and then states \u201cNon\u2011current portion of term debt $\u202f68,208\u201d for the 2026 column\u3010aapl_10k_fy2026.txt\u3011.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 6.69)",
+    "sources": [
+      {
+        "source": "aapl_10k_fy2026.txt",
+        "file_path": "data/raw/aapl_10k_fy2026.txt",
+        "score": 6.6938700675964355
+      }
+    ],
+    "sub_queries": [
+      "What was non-current term debt at September 26, 2026?",
+      "What is the debt structure and leverage ratio?"
+    ],
+    "error": null,
+    "seconds": 4.5
+  },
+  {
+    "id": "f18",
+    "question": "How much did the company pay for property, plant and equipment in fiscal 2026?",
+    "reference_answer": "$9,041 million.",
+    "answer": "The 10\u2011K excerpt you provided does **not** give a separate \u201ccapital\u2011expenditures\u201d (or \u201cproperty, plant and equipment purchases\u201d) line for fiscal 2026. The only PP&E\u2011related numbers that appear are:\n\n| Item | FY\u202f2026 | FY\u202f2025 |\n|------|---------|---------|\n| **Gross PP&E** (by major asset class) | **$129,935\u202fmillion** | $125,848\u202fmillion |\n| **Accumulated depreciation** | **$(77,851)\u202fmillion** | $(76,014)\u202fmillion |\n| **Depreciation expense** (PP&E) | **$8.7\u202fbillion** | $8.0\u202fbillion |\n\nFrom these figures we can calculate the **change in gross PP&E**:\n\n\\[\n\\text{Increase in gross PP&E}=129{,}935-125{,}848 = \\mathbf{4{,}087\\;million}\n\\]\n\nThis $4.087\u202fbillion reflects the net addition to the gross PP&E balance (i.e., purchases\u202f\u2013\u202fdisposals). Because the filing excerpt does not disclose any disposals (or a separate \u201ccapital expenditures\u201d line), we cannot isolate the total amount the company actually **paid** for PP&E during FY\u202f2026.\n\n**What is missing?**  \n- A disclosed \u201ccapital expenditures\u201d or \u201cproperty, plant and equipment purchases\u201d amount for FY\u202f2026.  \n- Information on any PP&E disposals (if any) that would allow us to adjust the $4.087\u202fbillion net increase to a gross purchase figure.\n\n**Bottom line:** Based on the available data, the only concrete figure related to PP&E spending is the **$4.087\u202fbillion increase in gross PP&E**, but the exact amount paid (capital expenditures) for PP&E in fiscal 2026 cannot be determined from the provided excerpts.\n\nThe 10\u2011K excerpt you provided does **not** give a separate \u201ccapital\u2011expenditures\u201d (or \u201cproperty, plant and equipment purchases\u201d) line for fiscal 2026. The only PP&E\u2011related numbers that appear are:\n\n| Item | FY\u202f2026 | FY\u202f2025 |\n|------|---------|---------|\n| **Gross PP&E** (by major asset class) | **$129,935\u202fmillion** | $125,848\u202fmillion |\n| **Accumulated depreciation** | **$(77,851)\u202fmillion** | $(76,014)\u202fmillion |\n| **Depreciation expense** (PP&E) | **$8.7\u202fbillion** | $8.0\u202fbillion |\n\nFrom these figures we can calculate the **change in gross PP&E**:\n\n\\[\n\\text{Increase in gross PP&E}=129{,}935-125{,}848 = \\mathbf{4{,}087\\;million}\n\\]\n\nThis $4.087\u202fbillion reflects the net addition to the gross PP&E balance (i.e., purchases\u202f\u2013\u202fdisposals). Because the filing excerpt does not disclose any disposals (or a separate \u201ccapital expenditures\u201d line), we cannot isolate the total amount the company actually **paid** for PP&E during FY\u202f2026.\n\n**What is missing?**  \n- A disclosed \u201ccapital expenditures\u201d or \u201cproperty, plant and equipment purchases\u201d amount for FY\u202f2026.  \n- Information on any PP&E disposals (if any) that would allow us to adjust the $4.087\u202fbillion net increase to a gross purchase figure.\n\n**Bottom line:** Based on the available data, the only concrete figure related to PP&E spending is the **$4.087\u202fbillion increase in gross PP&E**, but the exact amount paid (capital expenditures) for PP&E in fiscal 2026 cannot be determined from the provided excerpts.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 7.95)",
+    "sources": [
+      {
+        "source": "aapl_10k_fy2026.txt",
+        "file_path": "data/raw/aapl_10k_fy2026.txt",
+        "score": 7.952060699462891
+      }
+    ],
+    "sub_queries": [
+      "How much did the company pay for property, plant and equipment in fiscal 2026?"
+    ],
+    "error": null,
+    "seconds": 9.0
+  },
+  {
+    "id": "f19",
+    "question": "What was total cost of sales in fiscal 2026?",
+    "reference_answer": "$245,232 million.",
+    "answer": "Apple reported total cost of sales of **$245,232\u202fmillion** for fiscal 2026. This figure is shown in the segment\u2011level table where the individual segment cost\u2011of\u2011sales amounts (Americas $101,321\u202fm, Europe $64,387\u202fm, Greater China $44,362\u202fm, Japan $15,203\u202fm, Rest of Asia\u202fPacific $19,959\u202fm) sum to $245,232\u202fm for the year.\n\nApple reported total cost of sales of **$245,232\u202fmillion** for fiscal 2026. This figure is shown in the segment\u2011level table where the individual segment cost\u2011of\u2011sales amounts (Americas $101,321\u202fm, Europe $64,387\u202fm, Greater China $44,362\u202fm, Japan $15,203\u202fm, Rest of Asia\u202fPacific $19,959\u202fm) sum to $245,232\u202fm for the year.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 6.24)",
+    "sources": [
+      {
+        "source": "aapl_10k_fy2026.txt",
+        "file_path": "data/raw/aapl_10k_fy2026.txt",
+        "score": 6.235681533813477
+      }
+    ],
+    "sub_queries": [
+      "What was total cost of sales in fiscal 2026?"
+    ],
+    "error": null,
+    "seconds": 13.1
+  },
+  {
+    "id": "f20",
+    "question": "What were the company's reportable segments in fiscal 2026?",
+    "reference_answer": "Americas, Europe, Greater China, Japan and Rest of Asia Pacific.",
+    "answer": "The 2026 Form\u202f10\u2011K lists five geographic reportable segments.\u202fAccording to the \u201cSegment Operating Performance\u201d table for fiscal 2026, the Company\u2019s reportable segments were:\n\n1. **Americas**  \n2. **Europe**  \n3. **Greater China**  \n4. **Japan**  \n5. **Rest of Asia\u202fPacific**  \n\nThese five segments are shown in the net\u2011sales breakdown for 2026 (e.g., \u201cAmericas\u202f$198,083\u202fmillion,\u201d \u201cEurope\u202f$127,604\u202fmillion,\u201d etc.)\u3010aapl_10k_fy2026.txt\u3011.\n\nThe 2026 Form\u202f10\u2011K lists five geographic reportable segments.\u202fAccording to the \u201cSegment Operating Performance\u201d table for fiscal 2026, the Company\u2019s reportable segments were:\n\n1. **Americas**  \n2. **Europe**  \n3. **Greater China**  \n4. **Japan**  \n5. **Rest of Asia\u202fPacific**  \n\nThese five segments are shown in the net\u2011sales breakdown for 2026 (e.g., \u201cAmericas\u202f$198,083\u202fmillion,\u201d \u201cEurope\u202f$127,604\u202fmillion,\u201d etc.)\u3010aapl_10k_fy2026.txt\u3011.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 6.01)",
+    "sources": [
+      {
+        "source": "aapl_10k_fy2026.txt",
+        "file_path": "data/raw/aapl_10k_fy2026.txt",
+        "score": 6.005993843078613
+      }
+    ],
+    "sub_queries": [
+      "What were the company's reportable segments in fiscal 2026?"
+    ],
+    "error": null,
+    "seconds": 5.0
+  }
+]

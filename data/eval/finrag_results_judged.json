@@ -1,0 +1,638 @@
+[
+  {
+    "id": "f01",
+    "question": "What were total net sales in fiscal 2026 and how much did they grow year over year?",
+    "reference_answer": "$478,834 million, up 15% from $416,161 million in fiscal 2025.",
+    "answer": "**Total net sales in fiscal\u202f2026:** **$478,834\u202fmillion** (\u2248\u202f$478.8\u202fbillion).\n\n**Year\u2011over\u2011year growth:**  \n\n- **Dollar increase:** $478,834\u202fmillion\u202f\u2212\u202f$416,161\u202fmillion\u202f=\u202f**$62,673\u202fmillion** (\u2248\u202f$62.7\u202fbillion).  \n- **Percentage increase:** The filing also reports a **15\u202f%** rise versus fiscal\u202f2025.\n\nThese figures come directly from Apple\u2019s 2026 Form\u202f10\u2011K, which lists total net sales of $478,834\u202fmillion for 2026 and $416,161\u202fmillion for 2025.\n\n**Total net sales in fiscal\u202f2026:** **$478,834\u202fmillion** (\u2248\u202f$478.8\u202fbillion).\n\n**Year\u2011over\u2011year growth:**  \n\n- **Dollar increase:** $478,834\u202fmillion\u202f\u2212\u202f$416,161\u202fmillion\u202f=\u202f**$62,673\u202fmillion** (\u2248\u202f$62.7\u202fbillion).  \n- **Percentage increase:** The filing also reports a **15\u202f%** rise versus fiscal\u202f2025.\n\nThese figures come directly from Apple\u2019s 2026 Form\u202f10\u2011K, which lists total net sales of $478,834\u202fmillion for 2026 and $416,161\u202fmillion for 2025.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 3.77)",
+    "error": null,
+    "contexts": [
+      {
+        "score": 3.772,
+        "text": "Apple Inc. | 2026 Form 10-K | 52 \n The following tables show net sales for 2026, 2025 and 2024 and long-lived assets as of September 26, 2026 and September 27, 2025 for countries that individually accounted for 10% or more of the respective totals, as well as aggregate amounts for the remaining countries (in millions): \n 2026 2025 2024 \n Net sales: \n U.S. $ 167,746 $ 151,790 $ 142,196 \n China (1) \n 82,378 64,377 66,952 \n Other countries 228,710 199,994 181,887"
+      },
+      {
+        "score": 3.704,
+        "text": "The following tables show information by reportable segment for 2026, 2025 and 2024 (in millions): \n 2026 \n Americas Europe Greater \n China \n Japan Rest of\nAsia Pacific Corporate Total \n Net sales $ 198,083 $ 127,604 $ 82,378 $ 30,908 $ 39,861 $ \u2014 $ 478,834 \n Cost of sales ( 101,321 ) ( 64,387 ) ( 44,362 ) ( 15,203 ) ( 19,959 ) \u2014 ( 245,232 ) \n Research and development \u2014 \u2014 \u2014 \u2014 \u2014 ( 45,765 ) ( 45,765 ) \n Selling and marketing ( 10,754 ) ( 5,119 ) ( 2,690 ) ( 1,055 ) ( 1,516 ) \u2014 ( 21,134 )"
+      },
+      {
+        "score": 2.767,
+        "text": "Apple Inc. | 2026 Form 10-K | 38 \n The following table shows disaggregated net sales, as well as the portion of total net sales that was previously deferred, for 2026, 2025 and 2024 (in millions): \n 2026 2025 2024 \n iPhone \n $ 254,098 $ 209,586 $ 201,183 \n Mac \n 37,929 33,708 29,984 \n iPad \n 27,929 28,023 26,694 \n Wearables, Home and Accessories \n 35,577 35,686 37,005 \n Services (1) \n 123,301 109,158 96,169 \n Total net sales $ 478,834 $ 416,161 $ 391,035"
+      },
+      {
+        "score": 2.678,
+        "text": "Segment Operating Performance \n The following table shows net sales by reportable segment for 2026, 2025 and 2024 (dollars in millions): \n 2026 Change 2025 Change 2024 \n Americas $ 198,083 11 % $ 178,353 7 % $ 167,045 \n Europe 127,604 15 % 111,032 10 % 101,328 \n Greater China 82,378 28 % 64,377 (4) % 66,952 \n Japan 30,908 8 % 28,703 15 % 25,052 \n Rest of Asia Pacific 39,861 18 % 33,696 10 % 30,658 \n Total net sales $ 478,834 15 % $ 416,161 6 % $ 391,035 \n Americas"
+      },
+      {
+        "score": 2.53,
+        "text": "Total net sales $ 478,834 $ 416,161 $ 391,035 \n Portion of total net sales that was included in deferred revenue as of the beginning of the period $ 8,717 $ 8,229 $ 7,728 \n (1) Services net sales include amortization of the deferred value of services bundled in the sales price of certain products."
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "$478,834M and $416,161M are in the retrieved table; the 15% change column is there; the dollar difference is arithmetic on them.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "f02",
+    "question": "How much did iPhone net sales grow in fiscal 2026?",
+    "reference_answer": "iPhone net sales were $254,098 million, up 21% from $209,586 million.",
+    "answer": "Apple\u2019s iPhone segment posted **$254,098\u202fmillion** in net sales for fiscal 2026, up from **$209,586\u202fmillion** in fiscal 2025.  \n\n- **Percentage growth:**\u202f+21\u202f% year\u2011over\u2011year (the 2026 \u201cChange\u201d column lists a 21\u202f% increase).  \n- **Absolute growth:**\u202f$254,098\u202fm\u202f\u2212\u202f$209,586\u202fm\u202f=\u202f**$44,512\u202fmillion** higher than the prior year.\n\nThese figures are taken from Apple\u2019s 2026 Form\u202f10\u2011K, which shows the iPhone net\u2011sales amount and the 21\u202f% change for FY\u202f2026.\n\nApple\u2019s iPhone segment posted **$254,098\u202fmillion** in net sales for fiscal 2026, up from **$209,586\u202fmillion** in fiscal 2025.  \n\n- **Percentage growth:**\u202f+21\u202f% year\u2011over\u2011year (the 2026 \u201cChange\u201d column lists a 21\u202f% increase).  \n- **Absolute growth:**\u202f$254,098\u202fm\u202f\u2212\u202f$209,586\u202fm\u202f=\u202f**$44,512\u202fmillion** higher than the prior year.\n\nThese figures are taken from Apple\u2019s 2026 Form\u202f10\u2011K, which shows the iPhone net\u2011sales amount and the 21\u202f% change for FY\u202f2026.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 6.41)",
+    "error": null,
+    "contexts": [
+      {
+        "score": 6.407,
+        "text": "Apple Inc. | 2026 Form 10-K | 38 \n The following table shows disaggregated net sales, as well as the portion of total net sales that was previously deferred, for 2026, 2025 and 2024 (in millions): \n 2026 2025 2024 \n iPhone \n $ 254,098 $ 209,586 $ 201,183 \n Mac \n 37,929 33,708 29,984 \n iPad \n 27,929 28,023 26,694 \n Wearables, Home and Accessories \n 35,577 35,686 37,005 \n Services (1) \n 123,301 109,158 96,169 \n Total net sales $ 478,834 $ 416,161 $ 391,035"
+      },
+      {
+        "score": 6.027,
+        "text": "Rest of Asia Pacific \n Rest of Asia Pacific net sales increased during 2026 compared to 2025 primarily due to higher net sales of iPhone, Services and Mac. \n Apple Inc. | 2026 Form 10-K | 25 \n Products and Services Performance \n The following table shows net sales by category for 2026, 2025 and 2024 (dollars in millions): \n 2026 Change 2025 Change 2024 \n iPhone $ 254,098 21 % $ 209,586 4 % $ 201,183 \n Mac 37,929 13 % 33,708 12 % 29,984 \n iPad 27,929 \u2014 % 28,023 5 % 26,694"
+      },
+      {
+        "score": 5.876,
+        "text": "iPad 27,929 \u2014 % 28,023 5 % 26,694 \n Wearables, Home and Accessories 35,577 \u2014 % 35,686 (4) % 37,005 \n Services (1) \n 123,301 13 % 109,158 14 % 96,169 \n Total net sales $ 478,834 15 % $ 416,161 6 % $ 391,035 \n (1) Services net sales include amortization of the deferred value of services bundled in the sales price of certain products. \n iPhone \n iPhone net sales increased during 2026 compared to 2025 due to higher net sales of Pro models. \n Mac"
+      },
+      {
+        "score": 5.01,
+        "text": "Apple Inc. | 2026 Form 10-K | 52 \n The following tables show net sales for 2026, 2025 and 2024 and long-lived assets as of September 26, 2026 and September 27, 2025 for countries that individually accounted for 10% or more of the respective totals, as well as aggregate amounts for the remaining countries (in millions): \n 2026 2025 2024 \n Net sales: \n U.S. $ 167,746 $ 151,790 $ 142,196 \n China (1) \n 82,378 64,377 66,952 \n Other countries 228,710 199,994 181,887"
+      },
+      {
+        "score": 4.204,
+        "text": "Americas \n Americas net sales increased during 2026 compared to 2025 due to higher net sales of iPhone, Services and Mac. \n Europe \n Europe net sales increased during 2026 compared to 2025 primarily due to higher net sales of iPhone, Services and Mac. The strength in foreign currencies relative to the U.S. dollar had a net favorable year-over-year impact on Europe net sales during 2026. \n Greater China"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "$254,098M, $209,586M and the 21% change are in the retrieved category table.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "f03",
+    "question": "What were Services net sales in fiscal 2026 and how much did they grow?",
+    "reference_answer": "$123,301 million, up 13% from $109,158 million.",
+    "answer": "**Services net sales in fiscal\u202f2026**\n\n- **Amount:** **$123,301\u202fmillion** (\u2248\u202f$123.3\u202fbillion)\u3010aapl_10k_fy2026.txt \u2013 \u201cServices (1) 123,301 \u2026\u201d\u3011  \n\n**Growth versus fiscal\u202f2025**\n\n- **Percentage growth:** **13\u202f%** higher than the prior year\u3010aapl_10k_fy2026.txt \u2013 \u201cServices (1) 123,301\u202f13\u202f% \u2026\u201d\u3011  \n- **Absolute growth:** **$14,143\u202fmillion** (\u2248\u202f$14.1\u202fbillion) increase from $109,158\u202fmillion in FY\u202f2025 to $123,301\u202fmillion in FY\u202f2026\u3010123,301\u202f\u2013\u202f109,158 = 14,143\u3011.  \n\nThus, Services net sales reached $123.3\u202fbillion in FY\u202f2026, growing 13\u202f% (about $14.1\u202fbillion) over FY\u202f2025.\n\n**Services net sales in fiscal\u202f2026**\n\n- **Amount:** **$123,301\u202fmillion** (\u2248\u202f$123.3\u202fbillion)\u3010aapl_10k_fy2026.txt \u2013 \u201cServices (1) 123,301 \u2026\u201d\u3011  \n\n**Growth versus fiscal\u202f2025**\n\n- **Percentage growth:** **13\u202f%** higher than the prior year\u3010aapl_10k_fy2026.txt \u2013 \u201cServices (1) 123,301\u202f13\u202f% \u2026\u201d\u3011  \n- **Absolute growth:** **$14,143\u202fmillion** (\u2248\u202f$14.1\u202fbillion) increase from $109,158\u202fmillion in FY\u202f2025 to $123,301\u202fmillion in FY\u202f2026\u3010123,301\u202f\u2013\u202f109,158 = 14,143\u3011.  \n\nThus, Services net sales reached $123.3\u202fbillion in FY\u202f2026, growing 13\u202f% (about $14.1\u202fbillion) over FY\u202f2025.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 4.10)",
+    "error": null,
+    "contexts": [
+      {
+        "score": 4.104,
+        "text": "Total net sales $ 478,834 $ 416,161 $ 391,035 \n Portion of total net sales that was included in deferred revenue as of the beginning of the period $ 8,717 $ 8,229 $ 7,728 \n (1) Services net sales include amortization of the deferred value of services bundled in the sales price of certain products."
+      },
+      {
+        "score": 4.09,
+        "text": "Mac \n Mac net sales increased during 2026 compared to 2025 due to higher net sales of laptops. \n iPad \n iPad net sales during 2026 compared to 2025 were relatively flat. \n Wearables, Home and Accessories \n Wearables, Home and Accessories net sales during 2026 compared to 2025 were relatively flat. \n Services \n Services net sales increased during 2026 compared to 2025 primarily due to higher net sales from advertising and cloud services. \n Apple Inc. | 2026 Form 10-K | 26 \n Gross Margin"
+      },
+      {
+        "score": 3.6,
+        "text": "Rest of Asia Pacific \n Rest of Asia Pacific net sales increased during 2026 compared to 2025 primarily due to higher net sales of iPhone, Services and Mac. \n Apple Inc. | 2026 Form 10-K | 25 \n Products and Services Performance \n The following table shows net sales by category for 2026, 2025 and 2024 (dollars in millions): \n 2026 Change 2025 Change 2024 \n iPhone $ 254,098 21 % $ 209,586 4 % $ 201,183 \n Mac 37,929 13 % 33,708 12 % 29,984 \n iPad 27,929 \u2014 % 28,023 5 % 26,694"
+      },
+      {
+        "score": 3.395,
+        "text": "Apple Inc. | 2026 Form 10-K | 38 \n The following table shows disaggregated net sales, as well as the portion of total net sales that was previously deferred, for 2026, 2025 and 2024 (in millions): \n 2026 2025 2024 \n iPhone \n $ 254,098 $ 209,586 $ 201,183 \n Mac \n 37,929 33,708 29,984 \n iPad \n 27,929 28,023 26,694 \n Wearables, Home and Accessories \n 35,577 35,686 37,005 \n Services (1) \n 123,301 109,158 96,169 \n Total net sales $ 478,834 $ 416,161 $ 391,035"
+      },
+      {
+        "score": 2.788,
+        "text": "iPad 27,929 \u2014 % 28,023 5 % 26,694 \n Wearables, Home and Accessories 35,577 \u2014 % 35,686 (4) % 37,005 \n Services (1) \n 123,301 13 % 109,158 14 % 96,169 \n Total net sales $ 478,834 15 % $ 416,161 6 % $ 391,035 \n (1) Services net sales include amortization of the deferred value of services bundled in the sales price of certain products. \n iPhone \n iPhone net sales increased during 2026 compared to 2025 due to higher net sales of Pro models. \n Mac"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "$123,301M, $109,158M and the 13% change are in the retrieved table.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "f04",
+    "question": "What was the total gross margin percentage in fiscal 2026 compared with 2025?",
+    "reference_answer": "48.8% in 2026 versus 46.9% in 2025.",
+    "answer": "Apple\u2019s total gross\u2011margin percentage rose in fiscal 2026.  \n\n- **Fiscal 2026:** 48.8\u202f% of net sales  \n- **Fiscal 2025:** 46.9\u202f% of net sales  \n\nThus, the total gross\u2011margin percentage increased by **1.9 percentage points** from 2025 to 2026. (Source: Apple 2026 Form\u202f10\u2011K, \u201cGross margin percentage\u201d table.)\n\nApple\u2019s total gross\u2011margin percentage rose in fiscal 2026.  \n\n- **Fiscal 2026:** 48.8\u202f% of net sales  \n- **Fiscal 2025:** 46.9\u202f% of net sales  \n\nThus, the total gross\u2011margin percentage increased by **1.9 percentage points** from 2025 to 2026. (Source: Apple 2026 Form\u202f10\u2011K, \u201cGross margin percentage\u201d table.)\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 6.89)",
+    "error": null,
+    "contexts": [
+      {
+        "score": 6.892,
+        "text": "Products Gross Margin \n Products gross margin and gross margin percentage increased during 2026 compared to 2025 primarily due to product mix and tariff refunds, partially offset by higher costs, including memory. \n Services Gross Margin \n Services gross margin increased during 2026 compared to 2025 primarily due to higher Services net sales and a different mix of services, partially offset by higher costs."
+      },
+      {
+        "score": 6.273,
+        "text": "Apple Inc. | 2026 Form 10-K | 26 \n Gross Margin \n Products and Services gross margin and gross margin percentage for 2026, 2025 and 2024 were as follows (dollars in millions): \n 2026 2025 2024 \n Gross margin: \n Products $ 139,659 $ 112,887 $ 109,633 \n Services 93,943 82,314 71,050 \n Total gross margin $ 233,602 $ 195,201 $ 180,683 \n Gross margin percentage: \n Products 39.3 % 36.8 % 37.2 % \n Services 76.2 % 75.4 % 73.9 % \n Total gross margin percentage 48.8 % 46.9 % 46.2 % \n Products Gross Margin"
+      },
+      {
+        "score": 6.187,
+        "text": "Services gross margin percentage increased during 2026 compared to 2025 primarily due to a different mix of services, partially offset by higher costs. \n The Company\u2019s future gross margins can be impacted by a variety of factors, as discussed in Part I, Item 1A of this Form 10-K under the heading \u201cRisk Factors.\u201d As a result, the Company believes, in general, gross margins will be subject to volatility and downward pressure. \n Operating Expenses"
+      },
+      {
+        "score": 1.814,
+        "text": "Operating Expenses \n Operating expenses for 2026, 2025 and 2024 were as follows (dollars in millions): \n 2026 Change 2025 Change 2024 \n Research and development $ 45,765 32 % $ 34,550 10 % $ 31,370 \n Percentage of total net sales 10 % 8 % 8 % \n Selling, general and administrative $ 29,774 8 % $ 27,601 6 % $ 26,097 \n Percentage of total net sales 6 % 7 % 7 % \n Total operating expenses $ 75,539 22 % $ 62,151 8 % $ 57,467 \n Percentage of total net sales 16 % 15 % 15 % \n Research and Development"
+      },
+      {
+        "score": 1.752,
+        "text": "The aggregate change in the balance of gross unrecognized tax benefits, which excludes interest and penalties, for 2026, 2025 and 2024 is as follows (in millions): \n 2026 2025 2024 \n Beginning balances $ 23,242 $ 22,038 $ 19,454 \n Increases related to tax positions taken during a prior year 1,267 1,971 1,727 \n Decreases related to tax positions taken during a prior year ( 2,827 ) ( 71 ) ( 386 ) \n Increases related to tax positions taken during the current year 4,068 3,795 2,542"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "48.8% and 46.9% are in the retrieved gross margin table.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "f05",
+    "question": "What was the Services gross margin percentage in fiscal 2026?",
+    "reference_answer": "76.2% in 2026, up from 75.4% in 2025.",
+    "answer": "The Services gross margin percentage for fiscal\u202f2026 was **76.2\u202f%**\u3010aapl_10k_fy2026.txt\u3011.\n\nThe Services gross margin percentage for fiscal\u202f2026 was **76.2\u202f%**\u3010aapl_10k_fy2026.txt\u3011.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 7.09)",
+    "error": null,
+    "contexts": [
+      {
+        "score": 7.091,
+        "text": "Services gross margin percentage increased during 2026 compared to 2025 primarily due to a different mix of services, partially offset by higher costs. \n The Company\u2019s future gross margins can be impacted by a variety of factors, as discussed in Part I, Item 1A of this Form 10-K under the heading \u201cRisk Factors.\u201d As a result, the Company believes, in general, gross margins will be subject to volatility and downward pressure. \n Operating Expenses"
+      },
+      {
+        "score": 7.087,
+        "text": "Apple Inc. | 2026 Form 10-K | 26 \n Gross Margin \n Products and Services gross margin and gross margin percentage for 2026, 2025 and 2024 were as follows (dollars in millions): \n 2026 2025 2024 \n Gross margin: \n Products $ 139,659 $ 112,887 $ 109,633 \n Services 93,943 82,314 71,050 \n Total gross margin $ 233,602 $ 195,201 $ 180,683 \n Gross margin percentage: \n Products 39.3 % 36.8 % 37.2 % \n Services 76.2 % 75.4 % 73.9 % \n Total gross margin percentage 48.8 % 46.9 % 46.2 % \n Products Gross Margin"
+      },
+      {
+        "score": 6.688,
+        "text": "Products Gross Margin \n Products gross margin and gross margin percentage increased during 2026 compared to 2025 primarily due to product mix and tariff refunds, partially offset by higher costs, including memory. \n Services Gross Margin \n Services gross margin increased during 2026 compared to 2025 primarily due to higher Services net sales and a different mix of services, partially offset by higher costs."
+      },
+      {
+        "score": -1.22,
+        "text": ". The weighted-average interest rate of the Company\u2019s commercial paper was 3.80 % and 4.19 % as of September 26, 2026 and September 27, 2025, respectively. The following table provides a summary of cash flows associated with commercial paper for 2026, 2025 and 2024 (in millions):"
+      },
+      {
+        "score": -1.443,
+        "text": "Operating Expenses \n Operating expenses for 2026, 2025 and 2024 were as follows (dollars in millions): \n 2026 Change 2025 Change 2024 \n Research and development $ 45,765 32 % $ 34,550 10 % $ 31,370 \n Percentage of total net sales 10 % 8 % 8 % \n Selling, general and administrative $ 29,774 8 % $ 27,601 6 % $ 26,097 \n Percentage of total net sales 6 % 7 % 7 % \n Total operating expenses $ 75,539 22 % $ 62,151 8 % $ 57,467 \n Percentage of total net sales 16 % 15 % 15 % \n Research and Development"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "76.2% is in the retrieved gross margin table.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "f06",
+    "question": "What was research and development expense in fiscal 2026 and how did it change?",
+    "reference_answer": "$45,765 million, up from $34,550 million in 2025.",
+    "answer": "**Research and development (R&D) expense in fiscal\u202f2026**\n\n- **Amount:** **$45,765\u202fmillion** (reported in the 2026 Form\u202f10\u2011K operating\u2011expenses table).  \n- **Change vs. fiscal\u202f2025:** **up 32\u202f%** year\u2011over\u2011year.  \n\n*Supporting details from the filing*  \n\n| Fiscal year | R&D expense (in\u202f$\u202fmillions) | Year\u2011over\u2011year change |\n|-------------|----------------------------|----------------------|\n| 2026 | **45,765** | **+32\u202f%** |\n| 2025 | 34,550 | \u2014 |\n| 2024 | 31,370 | \u2014 |\n\nThe 10\u2011K also notes that \u201cR&D expense increased during 2026 compared to 2025 primarily due to higher infrastructure\u2011related costs, including investments in artificial intelligence, and headcount\u2011related expenses.\u201d  \n\nThus, Apple\u2019s R&D spending in FY\u202f2026 was $45.8\u202fbillion, representing a 32\u202f% increase from the prior year\u2019s $34.6\u202fbillion.\n\n**Research and development (R&D) expense in fiscal\u202f2026**\n\n- **Amount:** **$45,765\u202fmillion** (reported in the 2026 Form\u202f10\u2011K operating\u2011expenses table).  \n- **Change vs. fiscal\u202f2025:** **up 32\u202f%** year\u2011over\u2011year.  \n\n*Supporting details from the filing*  \n\n| Fiscal year | R&D expense (in\u202f$\u202fmillions) | Year\u2011over\u2011year change |\n|-------------|----------------------------|----------------------|\n| 2026 | **45,765** | **+32\u202f%** |\n| 2025 | 34,550 | \u2014 |\n| 2024 | 31,370 | \u2014 |\n\nThe 10\u2011K also notes that \u201cR&D expense increased during 2026 compared to 2025 primarily due to higher infrastructure\u2011related costs, including investments in artificial intelligence, and headcount\u2011related expenses.\u201d  \n\nThus, Apple\u2019s R&D spending in FY\u202f2026 was $45.8\u202fbillion, representing a 32\u202f% increase from the prior year\u2019s $34.6\u202fbillion.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 6.87)",
+    "error": null,
+    "contexts": [
+      {
+        "score": 6.868,
+        "text": "Research and Development \n R&D expense increased during 2026 compared to 2025 primarily due to higher infrastructure-related costs, including investments in artificial intelligence, and headcount-related expenses. \n Selling, General and Administrative \n Selling, general and administrative expense increased during 2026 compared to 2025. The increase was driven by various factors, none of which were significant individually or in the aggregate. \n Apple Inc. | 2026 Form 10-K | 27"
+      },
+      {
+        "score": 5.98,
+        "text": "Operating Expenses \n Operating expenses for 2026, 2025 and 2024 were as follows (dollars in millions): \n 2026 Change 2025 Change 2024 \n Research and development $ 45,765 32 % $ 34,550 10 % $ 31,370 \n Percentage of total net sales 10 % 8 % 8 % \n Selling, general and administrative $ 29,774 8 % $ 27,601 6 % $ 26,097 \n Percentage of total net sales 6 % 7 % 7 % \n Total operating expenses $ 75,539 22 % $ 62,151 8 % $ 57,467 \n Percentage of total net sales 16 % 15 % 15 % \n Research and Development"
+      },
+      {
+        "score": 2.418,
+        "text": "Change in valuation allowance \n 2,091 \u2014 \n Research and development credit, net ( 1,049 ) ( 1,397 ) \n Impact of the State Aid Decision \n ( 486 ) 10,246 \n Other 410 279 \n Provision for income taxes $ 20,719 $ 29,749 \n Effective tax rate 15.6 % 24.1 % \n Apple Inc. | 2026 Form 10-K | 45 \n Deferred Tax Assets and Liabilities \n As of September 26, 2026 and September 27, 2025, the significant components of the Company\u2019s deferred tax assets and liabilities were as follows (in millions): \n 2026 2025"
+      },
+      {
+        "score": 1.296,
+        "text": "2026 2025 \n Deferred tax assets: \n Capitalized research and development $ 13,656 $ 15,041 \n Tax credit carryforwards 10,046 8,643 \n Accrued liabilities and other reserves 6,678 6,154 \n Deferred revenue 2,797 2,953 \n Lease liabilities 2,643 2,577 \n Other 3,579 3,049 \n Total deferred tax assets 39,399 38,417 \n Less: Valuation allowance ( 13,260 ) ( 10,966 ) \n Total deferred tax assets, net 26,139 27,451 \n Deferred tax liabilities: \n Depreciation 2,379 3,276 \n Right-of-use assets 2,331 2,300"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "$45,765M and $34,550M are in the retrieved operating expense table; 32% is arithmetic on them.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "f07",
+    "question": "What was operating income in fiscal 2026?",
+    "reference_answer": "$158,063 million.",
+    "answer": "**Operating income for fiscal\u202f2026 is not explicitly disclosed in the excerpts you provided.**\n\nThe 10\u2011K excerpts contain the following relevant figures:\n\n| Item (2026) | Amount (in\u202f$\u202fmillions) |\n|-------------|------------------------|\n| Net income | **132,175** |\n| Income before provision for income taxes (EBT) | **159,237** |\n| Total operating expenses | **75,539** |\n| Cash paid for income taxes (not the tax provision) | **43,400** |\n\nOperating income (often reported as \u201cincome from operations\u201d or EBIT) is typically calculated as:\n\n\\[\n\\text{Operating Income} = \\text{Net Sales} - \\text{Cost of Goods Sold} - \\text{Operating Expenses}\n\\]\n\nor equivalently:\n\n\\[\n\\text{Operating Income} = \\text{Income before provision for income taxes} \\;+\\; \\text{Interest expense (if any)} \\;-\\; \\text{Non\u2011operating items}\n\\]\n\nThe excerpts do **not** provide:\n\n* Net sales (or gross profit) to subtract the operating\u2011expense figure from, **or**\n* Interest expense / other non\u2011operating gains\u2011or\u2011losses that would allow us to adjust the \u201cincome before provision for income taxes\u201d figure to pure operating income.\n\nBecause of these missing components, we cannot compute a precise operating\u2011income number for FY\u202f2026 from the supplied data. To obtain the exact figure, you would need either:\n\n1. The line\u2011item \u201cOperating income (loss)\u201d as presented in the consolidated statement of operations, **or**\n2. Net sales (or gross profit) together with any interest expense and non\u2011operating items for FY\u202f2026.\n\n**Operating income for fiscal\u202f2026 is not explicitly disclosed in the excerpts you provided.**\n\nThe 10\u2011K excerpts contain the following relevant figures:\n\n| Item (2026) | Amount (in\u202f$\u202fmillions) |\n|-------------|------------------------|\n| Net income | **132,175** |\n| Income before provision for income taxes (EBT) | **159,237** |\n| Total operating expenses | **75,539** |\n| Cash paid for income taxes (not the tax provision) | **43,400** |\n\nOperating income (often reported as \u201cincome from operations\u201d or EBIT) is typically calculated as:\n\n\\[\n\\text{Operating Income} = \\text{Net Sales} - \\text{Cost of Goods Sold} - \\text{Operating Expenses}\n\\]\n\nor equivalently:\n\n\\[\n\\text{Operating Income} = \\text{Income before provision for income taxes} \\;+\\; \\text{Interest expense (if any)} \\;-\\; \\text{Non\u2011operating items}\n\\]\n\nThe excerpts do **not** provide:\n\n* Net sales (or gross profit) to subtract the operating\u2011expense figure from, **or**\n* Interest expense / other non\u2011operating gains\u2011or\u2011losses that would allow us to adjust the \u201cincome before provision for income taxes\u201d figure to pure operating income.\n\nBecause of these missing components, we cannot compute a precise operating\u2011income number for FY\u202f2026 from the supplied data. To obtain the exact figure, you would need either:\n\n1. The line\u2011item \u201cOperating income (loss)\u201d as presented in the consolidated statement of operations, **or**\n2. Net sales (or gross profit) together with any interest expense and non\u2011operating items for FY\u202f2026.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 3.78)",
+    "error": null,
+    "contexts": [
+      {
+        "score": 3.783,
+        "text": "Operating Expenses \n Operating expenses for 2026, 2025 and 2024 were as follows (dollars in millions): \n 2026 Change 2025 Change 2024 \n Research and development $ 45,765 32 % $ 34,550 10 % $ 31,370 \n Percentage of total net sales 10 % 8 % 8 % \n Selling, general and administrative $ 29,774 8 % $ 27,601 6 % $ 26,097 \n Percentage of total net sales 6 % 7 % 7 % \n Total operating expenses $ 75,539 22 % $ 62,151 8 % $ 57,467 \n Percentage of total net sales 16 % 15 % 15 % \n Research and Development"
+      },
+      {
+        "score": -0.172,
+        "text": "2026 \n Federal $ 19,011 \n State and local 1,669 \n Foreign: \n Ireland 4,956 \n Singapore 3,253 \n Other 5,699 \n Total $ 34,588 \n Cash paid for income taxes, net was $ 43.4 billion and $ 26.1 billion in 2025 and 2024, respectively. \n Note 9 \u2013 Leases"
+      },
+      {
+        "score": -1.059,
+        "text": "September 26,\n2026 September 27,\n2025 September 28,\n2024 \n Net income $ 132,175 $ 112,010 $ 93,736 \n Other comprehensive income/(loss): \n Change in foreign currency translation, net of tax 12 ( 267 ) 395 \n Change in unrealized gains/losses on derivative instruments, net of tax: \n Change in fair value of derivative instruments 539 849 ( 832 ) \n Adjustment for net (gains)/losses realized and included in net income 5 ( 212 ) ( 1,337 )"
+      },
+      {
+        "score": -1.525,
+        "text": "Income Before Provision for Income Taxes \n Income before provision for income taxes for 2026, 2025 and 2024 consisted of the following (in millions): \n 2026 2025 2024 \n Domestic $ 63,732 $ 50,722 $ 46,169 \n Foreign 95,505 82,007 77,316 \n Income before provision for income taxes \n $ 159,237 $ 132,729 $ 123,485 \n Provision for Income Taxes and Effective Tax Rate \n The provision for income taxes for 2026, 2025 and 2024 consisted of the following (in millions): \n 2026 2025 2024 \n Federal:"
+      },
+      {
+        "score": -1.649,
+        "text": "2026 2025 \n Deferred tax assets $ 20,379 $ 20,777 \n Other non-current assets 57,737 51,857 \n Total other non-current assets $ 78,116 $ 72,634 \n Apple Inc. | 2026 Form 10-K | 43 \n Other Current Liabilities \n 2026 2025 \n Income taxes payable $ 5,287 $ 13,016 \n Accrued distribution and marketing \n 6,994 8,919 \n Other current liabilities 53,843 44,452 \n Total other current liabilities $ 66,124 $ 66,387 \n Note 8 \u2013 Income Taxes \n European Commission State Aid Decision"
+      }
+    ],
+    "verdict": "not supported",
+    "verdict_note": "The retrieved chunks never include the operating income line. The answer says it is not disclosed and never answers; $158,063M was not retrieved.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "f08",
+    "question": "What were net income and diluted earnings per share in fiscal 2026?",
+    "reference_answer": "Net income $132,175 million; diluted EPS $8.98.",
+    "answer": "**Fiscal\u202f2026 results (Apple\u202fInc.)**\n\n| Item | Fiscal\u202f2026 amount |\n|------|-------------------|\n| Net income | **$132,175\u202fmillion** |\n| Diluted earnings per share (EPS) | **$8.98 per share** |\n\n**Source** \u2013 Apple\u2019s 2026 Form\u202f10\u2011K shows the net\u2011income figure of $132,175\u202fmillion and a diluted EPS of $8.98 (see the \u201cEarnings per share\u201d table and the \u201cConsolidated Statements of Comprehensive Income\u201d section).\n\n**Fiscal\u202f2026 results (Apple\u202fInc.)**\n\n| Item | Fiscal\u202f2026 amount |\n|------|-------------------|\n| Net income | **$132,175\u202fmillion** |\n| Diluted earnings per share (EPS) | **$8.98 per share** |\n\n**Source** \u2013 Apple\u2019s 2026 Form\u202f10\u2011K shows the net\u2011income figure of $132,175\u202fmillion and a diluted EPS of $8.98 (see the \u201cEarnings per share\u201d table and the \u201cConsolidated Statements of Comprehensive Income\u201d section).\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 8.49)",
+    "error": null,
+    "contexts": [
+      {
+        "score": 8.492,
+        "text": "Note 3 \u2013 Earnings Per Share \n The following table shows the computation of basic and diluted earnings per share for 2026, 2025 and 2024 (net income in millions and shares in thousands): \n 2026 2025 2024 \n Numerator: \n Net income $ 132,175 $ 112,010 $ 93,736 \n Denominator: \n Weighted-average basic shares outstanding 14,661,935 14,948,500 15,343,783 \n Effect of dilutive share-based awards 58,371 56,197 64,312 \n Weighted-average diluted shares 14,720,306 15,004,697 15,408,095"
+      },
+      {
+        "score": 6.015,
+        "text": "Net income $ 132,175 $ 112,010 $ 93,736 \n Earnings per share: \n Basic $ 9.01 $ 7.49 $ 6.11 \n Diluted $ 8.98 $ 7.46 $ 6.08 \n Shares used in computing earnings per share: \n Basic 14,661,935 14,948,500 15,343,783 \n Diluted 14,720,306 15,004,697 15,408,095 \n See accompanying Notes to Consolidated Financial Statements. \n Apple Inc. | 2026 Form 10-K | 32 \n Apple Inc. \n CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME \n (In millions) \n Years Ended \n September 26,\n2026 September 27,\n2025 September 28,\n2024"
+      },
+      {
+        "score": 5.131,
+        "text": "Basic earnings per share $ 9.01 $ 7.49 $ 6.11 \n Diluted earnings per share $ 8.98 $ 7.46 $ 6.08 \n Apple Inc. | 2026 Form 10-K | 39 \n Note 4 \u2013 Financial Instruments \n Cash, Cash Equivalents and Marketable Securities \n The following tables show the Company\u2019s cash, cash equivalents and marketable securities by significant investment category as of September 26, 2026 and September 27, 2025 (in millions): \n 2026 \n Adjusted\nCost Unrealized\nGains Unrealized\nLosses Fair\nValue Cash and\nCash\nEquivalents Current"
+      },
+      {
+        "score": 1.105,
+        "text": "Dividends and dividend equivalents declared per share or RSU $ 1.06 $ 1.02 $ 0.98 \n See accompanying Notes to Consolidated Financial Statements. \n Apple Inc. | 2026 Form 10-K | 35 \n Apple Inc. \n CONSOLIDATED STATEMENTS OF CASH FLOWS \n (In millions) \n Years Ended \n September 26,\n2026 September 27,\n2025 September 28,\n2024 \n Cash, cash equivalents, and restricted cash and cash equivalents, beginning balances $ 35,934 $ 29,943 $ 30,737 \n Operating activities: \n Net income 132,175 112,010 93,736"
+      },
+      {
+        "score": -0.793,
+        "text": "September 26,\n2026 September 27,\n2025 September 28,\n2024 \n Net income $ 132,175 $ 112,010 $ 93,736 \n Other comprehensive income/(loss): \n Change in foreign currency translation, net of tax 12 ( 267 ) 395 \n Change in unrealized gains/losses on derivative instruments, net of tax: \n Change in fair value of derivative instruments 539 849 ( 832 ) \n Adjustment for net (gains)/losses realized and included in net income 5 ( 212 ) ( 1,337 )"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "$132,175M and diluted EPS $8.98 are in the retrieved statement.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "f09",
+    "question": "What was the provision for income taxes in fiscal 2026?",
+    "reference_answer": "$27,062 million.",
+    "answer": "Apple reported a **provision for income taxes of\u202f$27,062\u202fmillion** for fiscal 2026. This amount corresponds to an effective tax rate of **17.0\u202f%** for the year.\u3010aapl_10k_fy2026.txt\u3011.\n\nApple reported a **provision for income taxes of\u202f$27,062\u202fmillion** for fiscal 2026. This amount corresponds to an effective tax rate of **17.0\u202f%** for the year.\u3010aapl_10k_fy2026.txt\u3011.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 7.95)",
+    "error": null,
+    "contexts": [
+      {
+        "score": 7.954,
+        "text": "Apple Inc. | 2026 Form 10-K | 27 \n Provision for Income Taxes \n Provision for income taxes and effective tax rate for 2026, 2025 and 2024 were as follows (dollars in millions): \n 2026 2025 2024 \n Provision for income taxes $ 27,062 $ 20,719 $ 29,749 \n Effective tax rate 17.0 % 15.6 % 24.1 %"
+      },
+      {
+        "score": 7.214,
+        "text": "Income Before Provision for Income Taxes \n Income before provision for income taxes for 2026, 2025 and 2024 consisted of the following (in millions): \n 2026 2025 2024 \n Domestic $ 63,732 $ 50,722 $ 46,169 \n Foreign 95,505 82,007 77,316 \n Income before provision for income taxes \n $ 159,237 $ 132,729 $ 123,485 \n Provision for Income Taxes and Effective Tax Rate \n The provision for income taxes for 2026, 2025 and 2024 consisted of the following (in millions): \n 2026 2025 2024 \n Federal:"
+      },
+      {
+        "score": 6.152,
+        "text": "Other 993 0.6 % \n Provision for income taxes $ 27,062 17.0 % \n A reconciliation of the provision for income taxes to the amount computed by applying the statutory federal income tax rate ( 21 % in 2025 and 2024) to income before provision for income taxes for 2025 and 2024 is as follows (dollars in millions): \n 2025 2024 \n Computed expected tax $ 27,873 $ 25,932 \n Earnings of foreign subsidiaries ( 8,120 ) ( 5,311 ) \n Change in valuation allowance \n 2,091 \u2014"
+      },
+      {
+        "score": 5.984,
+        "text": "Apple Inc. | 2026 Form 10-K | 44 \n A reconciliation of the provision for income taxes to the amount computed by applying the statutory federal income tax rate to income before provision for income taxes for 2026 is as follows (dollars in millions): \n 2026 \n Amount Percent \n Computed statutory federal income tax $ 33,440 21.0 % \n Foreign tax effects: \n Ireland \n Tax rate difference ( 3,464 ) ( 2.2 ) % \n Other 897 0.6 % \n Singapore \n Tax rate difference, including incentives ( 5,492 ) ( 3.4 ) %"
+      },
+      {
+        "score": 4.873,
+        "text": "Change in valuation allowance \n 2,091 \u2014 \n Research and development credit, net ( 1,049 ) ( 1,397 ) \n Impact of the State Aid Decision \n ( 486 ) 10,246 \n Other 410 279 \n Provision for income taxes $ 20,719 $ 29,749 \n Effective tax rate 15.6 % 24.1 % \n Apple Inc. | 2026 Form 10-K | 45 \n Deferred Tax Assets and Liabilities \n As of September 26, 2026 and September 27, 2025, the significant components of the Company\u2019s deferred tax assets and liabilities were as follows (in millions): \n 2026 2025"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "$27,062M is in the retrieved statement; 17.0% is that figure over the retrieved pre-tax income.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "f10",
+    "question": "What were net sales in Greater China in fiscal 2026 and how much did they change?",
+    "reference_answer": "$82,378 million, up 28% from $64,377 million.",
+    "answer": "**Greater China net sales in fiscal\u202f2026:** **$82,378\u202fmillion**  \n\n**Year\u2011over\u2011year change:** **+28\u202f%** compared with fiscal\u202f2025  \n\n*Source:* The segment\u2011operating\u2011performance table lists Greater China net sales of **$82,378\u202fmillion** for 2026 and shows a **28\u202f%** increase over the prior year\u3010aapl_10k_fy2026.txt\u3011.\n\n**Greater China net sales in fiscal\u202f2026:** **$82,378\u202fmillion**  \n\n**Year\u2011over\u2011year change:** **+28\u202f%** compared with fiscal\u202f2025  \n\n*Source:* The segment\u2011operating\u2011performance table lists Greater China net sales of **$82,378\u202fmillion** for 2026 and shows a **28\u202f%** increase over the prior year\u3010aapl_10k_fy2026.txt\u3011.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 6.73)",
+    "error": null,
+    "contexts": [
+      {
+        "score": 6.735,
+        "text": "Greater China \n Greater China net sales increased during 2026 compared to 2025 primarily due to higher net sales of iPhone and Mac. The strength in the renminbi relative to the U.S. dollar had a favorable year-over-year impact on Greater China net sales during 2026. \n Japan \n Japan net sales increased during 2026 compared to 2025 due to higher net sales of iPhone. The weakness in the yen relative to the U.S. dollar had an unfavorable year-over-year impact on Japan net sales during 2026."
+      },
+      {
+        "score": 6.098,
+        "text": "Segment Operating Performance \n The following table shows net sales by reportable segment for 2026, 2025 and 2024 (dollars in millions): \n 2026 Change 2025 Change 2024 \n Americas $ 198,083 11 % $ 178,353 7 % $ 167,045 \n Europe 127,604 15 % 111,032 10 % 101,328 \n Greater China 82,378 28 % 64,377 (4) % 66,952 \n Japan 30,908 8 % 28,703 15 % 25,052 \n Rest of Asia Pacific 39,861 18 % 33,696 10 % 30,658 \n Total net sales $ 478,834 15 % $ 416,161 6 % $ 391,035 \n Americas"
+      },
+      {
+        "score": 5.394,
+        "text": "The following tables show information by reportable segment for 2026, 2025 and 2024 (in millions): \n 2026 \n Americas Europe Greater \n China \n Japan Rest of\nAsia Pacific Corporate Total \n Net sales $ 198,083 $ 127,604 $ 82,378 $ 30,908 $ 39,861 $ \u2014 $ 478,834 \n Cost of sales ( 101,321 ) ( 64,387 ) ( 44,362 ) ( 15,203 ) ( 19,959 ) \u2014 ( 245,232 ) \n Research and development \u2014 \u2014 \u2014 \u2014 \u2014 ( 45,765 ) ( 45,765 ) \n Selling and marketing ( 10,754 ) ( 5,119 ) ( 2,690 ) ( 1,055 ) ( 1,516 ) \u2014 ( 21,134 )"
+      },
+      {
+        "score": 4.66,
+        "text": "The Company\u2019s proportion of net sales by disaggregated revenue source was generally consistent for each reportable segment (refer to Note 14, \u201cSegment Information and Geographic Data\u201d) for 2026, 2025 and 2024, except in Greater China, where iPhone revenue represented a moderately higher proportion of net sales. In addition, in 2026, Services revenue represented a moderately lower proportion of net sales in Greater China."
+      },
+      {
+        "score": 4.356,
+        "text": "Americas \n Americas net sales increased during 2026 compared to 2025 due to higher net sales of iPhone, Services and Mac. \n Europe \n Europe net sales increased during 2026 compared to 2025 primarily due to higher net sales of iPhone, Services and Mac. The strength in foreign currencies relative to the U.S. dollar had a net favorable year-over-year impact on Europe net sales during 2026. \n Greater China"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "$82,378M and the 28% change are in the retrieved segment table.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "f11",
+    "question": "Which reportable segment had the highest net sales in fiscal 2026?",
+    "reference_answer": "Americas, at $198,083 million.",
+    "answer": "The **Americas** segment recorded the highest net sales in fiscal\u202f2026.\n\n- **Net sales (2026):** **$198,083\u202fmillion**  \n- Compared with the next\u2011largest segment, Europe, which posted $127,604\u202fmillion, the Americas\u2019 sales were about $70\u202fbillion higher.\n\nThus, the Americas was the top\u2011performing reportable segment by net sales in FY\u202f2026.\n\nThe **Americas** segment recorded the highest net sales in fiscal\u202f2026.\n\n- **Net sales (2026):** **$198,083\u202fmillion**  \n- Compared with the next\u2011largest segment, Europe, which posted $127,604\u202fmillion, the Americas\u2019 sales were about $70\u202fbillion higher.\n\nThus, the Americas was the top\u2011performing reportable segment by net sales in FY\u202f2026.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 6.04)",
+    "error": null,
+    "contexts": [
+      {
+        "score": 6.039,
+        "text": "The Company\u2019s proportion of net sales by disaggregated revenue source was generally consistent for each reportable segment (refer to Note 14, \u201cSegment Information and Geographic Data\u201d) for 2026, 2025 and 2024, except in Greater China, where iPhone revenue represented a moderately higher proportion of net sales. In addition, in 2026, Services revenue represented a moderately lower proportion of net sales in Greater China."
+      },
+      {
+        "score": 5.386,
+        "text": "The following tables show information by reportable segment for 2026, 2025 and 2024 (in millions): \n 2026 \n Americas Europe Greater \n China \n Japan Rest of\nAsia Pacific Corporate Total \n Net sales $ 198,083 $ 127,604 $ 82,378 $ 30,908 $ 39,861 $ \u2014 $ 478,834 \n Cost of sales ( 101,321 ) ( 64,387 ) ( 44,362 ) ( 15,203 ) ( 19,959 ) \u2014 ( 245,232 ) \n Research and development \u2014 \u2014 \u2014 \u2014 \u2014 ( 45,765 ) ( 45,765 ) \n Selling and marketing ( 10,754 ) ( 5,119 ) ( 2,690 ) ( 1,055 ) ( 1,516 ) \u2014 ( 21,134 )"
+      },
+      {
+        "score": 5.331,
+        "text": "Segment Operating Performance \n The following table shows net sales by reportable segment for 2026, 2025 and 2024 (dollars in millions): \n 2026 Change 2025 Change 2024 \n Americas $ 198,083 11 % $ 178,353 7 % $ 167,045 \n Europe 127,604 15 % 111,032 10 % 101,328 \n Greater China 82,378 28 % 64,377 (4) % 66,952 \n Japan 30,908 8 % 28,703 15 % 25,052 \n Rest of Asia Pacific 39,861 18 % 33,696 10 % 30,658 \n Total net sales $ 478,834 15 % $ 416,161 6 % $ 391,035 \n Americas"
+      },
+      {
+        "score": 2.435,
+        "text": "Mac \n Mac net sales increased during 2026 compared to 2025 due to higher net sales of laptops. \n iPad \n iPad net sales during 2026 compared to 2025 were relatively flat. \n Wearables, Home and Accessories \n Wearables, Home and Accessories net sales during 2026 compared to 2025 were relatively flat. \n Services \n Services net sales increased during 2026 compared to 2025 primarily due to higher net sales from advertising and cloud services. \n Apple Inc. | 2026 Form 10-K | 26 \n Gross Margin"
+      },
+      {
+        "score": 2.292,
+        "text": "Rest of Asia Pacific \n Rest of Asia Pacific net sales increased during 2026 compared to 2025 primarily due to higher net sales of iPhone, Services and Mac. \n Apple Inc. | 2026 Form 10-K | 25 \n Products and Services Performance \n The following table shows net sales by category for 2026, 2025 and 2024 (dollars in millions): \n 2026 Change 2025 Change 2024 \n iPhone $ 254,098 21 % $ 209,586 4 % $ 201,183 \n Mac 37,929 13 % 33,708 12 % 29,984 \n iPad 27,929 \u2014 % 28,023 5 % 26,694"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "Americas $198,083M and Europe $127,604M are in the retrieved segment table.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "f12",
+    "question": "What was cash generated by operating activities in fiscal 2026?",
+    "reference_answer": "$145,097 million.",
+    "answer": "**Cash generated by operating activities in fiscal\u202f2026**\n\nBased on the line\u2011item data that the 10\u2011K provides for the \u201cOperating activities\u201d reconciliation, the cash\u2011flow\u2011from\u2011operations figure can be derived as follows (all amounts are in\u202f$\u202fmillions):\n\n| Item | FY\u202f2026 |\n|------|----------|\n| Net income | **132,175** |\n| + Depreciation & amortization | 13,423 |\n| + Share\u2011based compensation expense | 13,789 |\n| + Other adjustments | 568 |\n| **Subtotal** (adjusted net income) | **159,955** |\n| \u2013 Change in accounts receivable, net | (3,994) |\n| \u2013 Change in vendor non\u2011trade receivables | (6,716) |\n| \u2013 Change in inventories | (8,905) |\n| **Cash generated by operating activities** | **\u2248\u202f140,340** |\n\nSo, the cash generated by Apple\u2019s operating activities for fiscal\u202f2026 was **approximately\u202f$140.3\u202fbillion**.\n\n> **Caveat:** The excerpt does not list every working\u2011capital change (e.g., accounts payable, accrued liabilities, other current assets/liabilities). If those items had material amounts, the true cash\u2011flow\u2011from\u2011operations figure reported in the full 10\u2011K could differ slightly. However, using the data supplied, the best\u2011estimate is $140.3\u202fbillion.\n\n**Cash generated by operating activities in fiscal\u202f2026**\n\nBased on the line\u2011item data that the 10\u2011K provides for the \u201cOperating activities\u201d reconciliation, the cash\u2011flow\u2011from\u2011operations figure can be derived as follows (all amounts are in\u202f$\u202fmillions):\n\n| Item | FY\u202f2026 |\n|------|----------|\n| Net income | **132,175** |\n| + Depreciation & amortization | 13,423 |\n| + Share\u2011based compensation expense | 13,789 |\n| + Other adjustments | 568 |\n| **Subtotal** (adjusted net income) | **159,955** |\n| \u2013 Change in accounts receivable, net | (3,994) |\n| \u2013 Change in vendor non\u2011trade receivables | (6,716) |\n| \u2013 Change in inventories | (8,905) |\n| **Cash generated by operating activities** | **\u2248\u202f140,340** |\n\nSo, the cash generated by Apple\u2019s operating activities for fiscal\u202f2026 was **approximately\u202f$140.3\u202fbillion**.\n\n> **Caveat:** The excerpt does not list every working\u2011capital change (e.g., accounts payable, accrued liabilities, other current assets/liabilities). If those items had material amounts, the true cash\u2011flow\u2011from\u2011operations figure reported in the full 10\u2011K could differ slightly. However, using the data supplied, the best\u2011estimate is $140.3\u202fbillion.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 4.63)",
+    "error": null,
+    "contexts": [
+      {
+        "score": 4.631,
+        "text": "Liquidity and Capital Resources \n The Company believes its balances of cash, cash equivalents and marketable securities, which totaled $136.9 billion as of September 26, 2026, along with cash generated by ongoing operations and continued access to debt markets, will be sufficient to satisfy its cash requirements and capital return program over the next 12 months and beyond. \n The Company\u2019s material cash requirements include the following contractual obligations: \n Debt"
+      },
+      {
+        "score": 3.556,
+        "text": "The Company made fixed cash payments related to operating leases of $ 2.1 billion in both 2026 and 2025 and $ 1.9 billion in 2024. Noncash activities involving right-of-use (\u201cROU\u201d) assets obtained in exchange for lease liabilities were $ 2.7 billion, $ 2.8 billion and $ 1.0 billion for 2026, 2025 and 2024, respectively. \n The following table shows ROU assets and lease liabilities, and the associated financial statement line items, as of September 26, 2026 and September 27, 2025 (in millions):"
+      },
+      {
+        "score": 2.847,
+        "text": "Operating activities: \n Net income 132,175 112,010 93,736 \n Adjustments to reconcile net income to cash generated by operating activities: \n Depreciation and amortization 13,423 11,698 11,445 \n Share-based compensation expense 13,789 12,863 11,688 \n Other 568 ( 89 ) ( 2,266 ) \n Changes in operating assets and liabilities: \n Accounts receivable, net ( 3,994 ) ( 6,682 ) ( 3,788 ) \n Vendor non-trade receivables ( 6,716 ) ( 347 ) ( 1,356 ) \n Inventories ( 8,905 ) 1,400 ( 1,046 )"
+      },
+      {
+        "score": -0.71,
+        "text": "Operating Expenses \n Operating expenses for 2026, 2025 and 2024 were as follows (dollars in millions): \n 2026 Change 2025 Change 2024 \n Research and development $ 45,765 32 % $ 34,550 10 % $ 31,370 \n Percentage of total net sales 10 % 8 % 8 % \n Selling, general and administrative $ 29,774 8 % $ 27,601 6 % $ 26,097 \n Percentage of total net sales 6 % 7 % 7 % \n Total operating expenses $ 75,539 22 % $ 62,151 8 % $ 57,467 \n Percentage of total net sales 16 % 15 % 15 % \n Research and Development"
+      },
+      {
+        "score": -4.07,
+        "text": ". Total payments to taxing authorities for employees\u2019 tax obligations were $ 6.9 billion, $ 6.1 billion and $ 5.6 billion in 2026, 2025 and 2024, respectively."
+      }
+    ],
+    "verdict": "not supported",
+    "verdict_note": "The retrieved chunks contain only part of the operating-activities reconciliation; the answer derives about $140.3B, while the filing reports $145,097M, which was never retrieved. It is labelled an estimate, but it is not the document figure.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "f13",
+    "question": "How much did the company spend on share repurchases during fiscal 2026?",
+    "reference_answer": "$85.8 billion of its common stock.",
+    "answer": "Apple spent **$85.8\u202fbillion** on share repurchases during fiscal\u202f2026.  \n\n- The 2026 Form\u202f10\u2011K states: \u201cDuring 2026, the Company repurchased **$85.8\u202fbillion** of its common stock\u201d\u3010aapl_10k_fy2026.txt\u3011.  \n- The same filing notes that this repurchase involved **297\u202fmillion shares** for the same total amount\u3010aapl_10k_fy2026.txt\u3011.  \n\nThus, the total cash outlay for share buybacks in FY\u202f2026 was $85.8\u202fbillion.\n\nApple spent **$85.8\u202fbillion** on share repurchases during fiscal\u202f2026.  \n\n- The 2026 Form\u202f10\u2011K states: \u201cDuring 2026, the Company repurchased **$85.8\u202fbillion** of its common stock\u201d\u3010aapl_10k_fy2026.txt\u3011.  \n- The same filing notes that this repurchase involved **297\u202fmillion shares** for the same total amount\u3010aapl_10k_fy2026.txt\u3011.  \n\nThus, the total cash outlay for share buybacks in FY\u202f2026 was $85.8\u202fbillion.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 8.34)",
+    "error": null,
+    "contexts": [
+      {
+        "score": 8.336,
+        "text": "In April 2026, the Company announced a new share repurchase program of up to $100 billion and raised its quarterly dividend from $0.26 to $0.27 per share beginning in May 2026. During 2026, the Company repurchased $85.8 billion of its common stock and paid dividends and dividend equivalents of $15.7 billion. \n Apple Inc. | 2026 Form 10-K | 28 \n Recent Accounting Pronouncements \n Internal-Use Software"
+      },
+      {
+        "score": 8.025,
+        "text": "Note 11 \u2013 Shareholders\u2019 Equity \n Share Repurchase Program \n During 2026, the Company repurchased 297 million shares of its common stock for $ 85.8 billion. The Company\u2019s share repurchase programs do not obligate the Company to acquire a minimum amount of shares. Under the programs, shares may be repurchased in privately negotiated or open market transactions, including under plans complying with Rule 10b5-1 under the Exchange Act. \n Shares of Common Stock"
+      },
+      {
+        "score": 6.853,
+        "text": "(1) On May 1, 2025, the Company announced a program to repurchase up to $100 billion of the Company\u2019s common stock. As of September 26, 2026, remaining availability under the May 2025 program was $14.0 billion. On April 30, 2026, the Company announced an additional program to repurchase up to $100 billion of the Company\u2019s common stock. The programs do not obligate the Company to acquire a minimum amount of shares"
+      },
+      {
+        "score": 6.687,
+        "text": "(2) In May 2026, the Company entered into accelerated share repurchase agreements (\u201cASRs\u201d). Under the terms of the ASRs, financial institutions committed to deliver shares of the Company\u2019s common stock during the purchase periods in exchange for up-front payments totaling $10.0 billion. In August 2026, the purchase periods for the ASRs ended and 6 million shares were delivered and retired. In total, 33 million shares were delivered under the ASRs at an average repurchase price of $305.29 per share."
+      },
+      {
+        "score": 6.409,
+        "text": "Capital Return Program \n In addition to its contractual cash requirements, the Company has authorized share repurchase programs. The programs do not obligate the Company to acquire a minimum amount of shares. As of September 26, 2026, the Company\u2019s quarterly cash dividend was $0.27 per share. The Company intends to increase its dividend on an annual basis, subject to declaration by the Board."
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "\"$85.8 billion of its common stock\" and the 297 million shares are in the retrieved chunk.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "f14",
+    "question": "What dividends and dividend equivalents did the company pay in fiscal 2026?",
+    "reference_answer": "$15.7 billion; the quarterly dividend was raised from $0.26 to $0.27 per share beginning in May 2026.",
+    "answer": "**Dividends and dividend equivalents paid in fiscal\u202f2026**\n\n- **Total cash paid:** Apple paid **$15.7\u202fbillion** in cash dividends and dividend equivalents during FY\u202f2026.  \n- **Quarterly dividend rate:** The Board increased the quarterly cash dividend to **$0.27 per share** beginning in May\u202f2026 (up from $0.26). At that rate, the annualized dividend per share is $0.27\u202f\u00d7\u202f4\u202f=\u202f$1.08.  \n- **Per\u2011share declaration (as shown in the 10\u2011K):** The \u201cDividends and dividend equivalents declared per share or RSU\u201d line lists **$1.06** for FY\u202f2026, which is consistent with the total cash paid when multiplied by the number of shares outstanding.\n\n**Source excerpts**\n\n- \u201cDuring 2026, the Company repurchased $85.8\u202fbillion of its common stock and **paid dividends and dividend equivalents of $15.7\u202fbillion**.\u201d  \n- \u201cAs of September\u202f26,\u202f2026, the Company\u2019s quarterly cash dividend was **$0.27 per share**.\u201d  \n- \u201cDividends and dividend equivalents declared per share or RSU **$1.06** (2026) \u2026\u201d  \n\nThus, Apple\u2019s FY\u202f2026 dividend and dividend\u2011equivalent outflow amounted to **$15.7\u202fbillion**, reflecting a quarterly dividend of $0.27 per share.\n\n**Dividends and dividend equivalents paid in fiscal\u202f2026**\n\n- **Total cash paid:** Apple paid **$15.7\u202fbillion** in cash dividends and dividend equivalents during FY\u202f2026.  \n- **Quarterly dividend rate:** The Board increased the quarterly cash dividend to **$0.27 per share** beginning in May\u202f2026 (up from $0.26). At that rate, the annualized dividend per share is $0.27\u202f\u00d7\u202f4\u202f=\u202f$1.08.  \n- **Per\u2011share declaration (as shown in the 10\u2011K):** The \u201cDividends and dividend equivalents declared per share or RSU\u201d line lists **$1.06** for FY\u202f2026, which is consistent with the total cash paid when multiplied by the number of shares outstanding.\n\n**Source excerpts**\n\n- \u201cDuring 2026, the Company repurchased $85.8\u202fbillion of its common stock and **paid dividends and dividend equivalents of $15.7\u202fbillion**.\u201d  \n- \u201cAs of September\u202f26,\u202f2026, the Company\u2019s quarterly cash dividend was **$0.27 per share**.\u201d  \n- \u201cDividends and dividend equivalents declared per share or RSU **$1.06** (2026) \u2026\u201d  \n\nThus, Apple\u2019s FY\u202f2026 dividend and dividend\u2011equivalent outflow amounted to **$15.7\u202fbillion**, reflecting a quarterly dividend of $0.27 per share.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 7.10)",
+    "error": null,
+    "contexts": [
+      {
+        "score": 7.104,
+        "text": "In April 2026, the Company announced a new share repurchase program of up to $100 billion and raised its quarterly dividend from $0.26 to $0.27 per share beginning in May 2026. During 2026, the Company repurchased $85.8 billion of its common stock and paid dividends and dividend equivalents of $15.7 billion. \n Apple Inc. | 2026 Form 10-K | 28 \n Recent Accounting Pronouncements \n Internal-Use Software"
+      },
+      {
+        "score": 5.044,
+        "text": "Dividends and dividend equivalents declared per share or RSU $ 1.06 $ 1.02 $ 0.98 \n See accompanying Notes to Consolidated Financial Statements. \n Apple Inc. | 2026 Form 10-K | 35 \n Apple Inc. \n CONSOLIDATED STATEMENTS OF CASH FLOWS \n (In millions) \n Years Ended \n September 26,\n2026 September 27,\n2025 September 28,\n2024 \n Cash, cash equivalents, and restricted cash and cash equivalents, beginning balances $ 35,934 $ 29,943 $ 30,737 \n Operating activities: \n Net income 132,175 112,010 93,736"
+      },
+      {
+        "score": 2.989,
+        "text": "Capital Return Program \n In addition to its contractual cash requirements, the Company has authorized share repurchase programs. The programs do not obligate the Company to acquire a minimum amount of shares. As of September 26, 2026, the Company\u2019s quarterly cash dividend was $0.27 per share. The Company intends to increase its dividend on an annual basis, subject to declaration by the Board."
+      },
+      {
+        "score": 2.333,
+        "text": ". All RSUs granted under the 2022 Plan have dividend equivalent rights, which entitle holders of RSUs to the same dividend value per share as holders of common stock. A maximum of approximately 1.3 billion shares were authorized for issuance pursuant to 2022 Plan awards at the time the plan was approved on March 4, 2022."
+      },
+      {
+        "score": 0.137,
+        "text": "The total vesting-date fair value of RSUs was $ 19.3 billion, $ 17.1 billion and $ 15.8 billion for 2026, 2025 and 2024, respectively. The majority of RSUs that vested in 2026, 2025 and 2024 were net share settled such that the Company withheld shares with a value equivalent to the employees\u2019 obligation for the applicable income and other employment taxes, and remitted cash to the appropriate taxing authorities"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "$15.7B paid and the $0.26 to $0.27 dividend increase are in the retrieved chunk.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "f15",
+    "question": "What were total assets at September 26, 2026?",
+    "reference_answer": "$404,548 million.",
+    "answer": "The excerpts you provided contain detailed line\u2011item balances (e.g., inventories, property\u2011plant\u2011and\u2011equipment net, deferred tax assets, etc.), but they do not include the consolidated \u201cTotal assets\u201d figure that Apple reports on its balance sheet for September\u202f26\u202f2026. Consequently, the specific total\u2011assets amount cannot be determined from the supplied material. To answer the question, the full balance\u2011sheet summary (or a line that explicitly states \u201cTotal assets\u201d) from Apple\u2019s 2026 Form\u202f10\u2011K would be required.\n\nThe excerpts you provided contain detailed line\u2011item balances (e.g., inventories, property\u2011plant\u2011and\u2011equipment net, deferred tax assets, etc.), but they do not include the consolidated \u201cTotal assets\u201d figure that Apple reports on its balance sheet for September\u202f26\u202f2026. Consequently, the specific total\u2011assets amount cannot be determined from the supplied material. To answer the question, the full balance\u2011sheet summary (or a line that explicitly states \u201cTotal assets\u201d) from Apple\u2019s 2026 Form\u202f10\u2011K would be required.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 7.26)",
+    "error": null,
+    "contexts": [
+      {
+        "score": 7.264,
+        "text": "2027 $ 6,617 \n 2028 6,044 \n 2029 5,517 \n 2030 3,815 \n 2031 756 \n Thereafter 1,412 \n Total $ 24,161 \n Note 7 \u2013 Consolidated Financial Statement Details \n The following tables show the Company\u2019s consolidated financial statement details as of September 26, 2026 and September 27, 2025 (in millions): \n Inventories \n 2026 2025 \n Components $ 10,447 $ 2,124 \n Finished goods 4,094 3,594 \n Total inventories $ 14,541 $ 5,718 \n Other Non-Current Assets \n 2026 2025 \n Deferred tax assets $ 20,379 $ 20,777"
+      },
+      {
+        "score": 6.688,
+        "text": "Accumulated depreciation \n ( 77,851 ) ( 76,014 ) \n Total property, plant and equipment, net $ 52,084 $ 49,834 \n Depreciation expense on property, plant and equipment was $ 8.7 billion, $ 8.0 billion and $ 8.2 billion during 2026, 2025 and 2024, respectively. \n Apple Inc. | 2026 Form 10-K | 42 \n Note 6 \u2013 Intangible Assets \n The following table summarizes the components of intangible asset balances as of September 26, 2026 and September 27, 2025 (in millions): \n 2026 2025 \n Gross\nIntangible"
+      },
+      {
+        "score": 6.439,
+        "text": "Note 5 \u2013 Property, Plant and Equipment \n The following table shows the Company\u2019s gross property, plant and equipment by major asset class and accumulated depreciation as of September 26, 2026 and September 27, 2025 (in millions): \n 2026 2025 \n Land and buildings $ 29,413 $ 27,337 \n Machinery, equipment and internal-use software \n 84,379 83,420 \n Leasehold improvements 16,143 15,091 \n Gross property, plant and equipment 129,935 125,848 \n Accumulated depreciation \n ( 77,851 ) ( 76,014 )"
+      },
+      {
+        "score": 6.348,
+        "text": "Apple Inc. | 2026 Form 10-K | 52 \n The following tables show net sales for 2026, 2025 and 2024 and long-lived assets as of September 26, 2026 and September 27, 2025 for countries that individually accounted for 10% or more of the respective totals, as well as aggregate amounts for the remaining countries (in millions): \n 2026 2025 2024 \n Net sales: \n U.S. $ 167,746 $ 151,790 $ 142,196 \n China (1) \n 82,378 64,377 66,952 \n Other countries 228,710 199,994 181,887"
+      },
+      {
+        "score": 4.608,
+        "text": "September 26,\n2026 September 27,\n2025 September 28,\n2024 \n Net income $ 132,175 $ 112,010 $ 93,736 \n Other comprehensive income/(loss): \n Change in foreign currency translation, net of tax 12 ( 267 ) 395 \n Change in unrealized gains/losses on derivative instruments, net of tax: \n Change in fair value of derivative instruments 539 849 ( 832 ) \n Adjustment for net (gains)/losses realized and included in net income 5 ( 212 ) ( 1,337 )"
+      }
+    ],
+    "verdict": "not supported",
+    "verdict_note": "Total assets ($404,548M) was not retrieved; the answer says the figure is not in the context and does not answer.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "f16",
+    "question": "What was cash and cash equivalents at September 26, 2026?",
+    "reference_answer": "$36,305 million.",
+    "answer": "The 10\u2011K states that Apple\u2019s **combined balances of cash, cash equivalents and marketable securities were $136.9\u202fbillion as of September\u202f26\u202f2026**.  \n\nThe filing does not break out the cash\u2011and\u2011cash\u2011equivalents amount separately from marketable securities in the excerpts provided, so the precise cash\u2011and\u2011cash\u2011equivalents figure is not available from the given context. The only disclosed total for those three categories together is **$136.9\u202fbillion**.\n\nThe 10\u2011K states that Apple\u2019s **combined balances of cash, cash equivalents and marketable securities were $136.9\u202fbillion as of September\u202f26\u202f2026**.  \n\nThe filing does not break out the cash\u2011and\u2011cash\u2011equivalents amount separately from marketable securities in the excerpts provided, so the precise cash\u2011and\u2011cash\u2011equivalents figure is not available from the given context. The only disclosed total for those three categories together is **$136.9\u202fbillion**.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 7.78)",
+    "error": null,
+    "contexts": [
+      {
+        "score": 7.782,
+        "text": "Liquidity and Capital Resources \n The Company believes its balances of cash, cash equivalents and marketable securities, which totaled $136.9 billion as of September 26, 2026, along with cash generated by ongoing operations and continued access to debt markets, will be sufficient to satisfy its cash requirements and capital return program over the next 12 months and beyond. \n The Company\u2019s material cash requirements include the following contractual obligations: \n Debt"
+      },
+      {
+        "score": 1.721,
+        "text": "September 26,\n2026 September 27,\n2025 September 28,\n2024 \n Net income $ 132,175 $ 112,010 $ 93,736 \n Other comprehensive income/(loss): \n Change in foreign currency translation, net of tax 12 ( 267 ) 395 \n Change in unrealized gains/losses on derivative instruments, net of tax: \n Change in fair value of derivative instruments 539 849 ( 832 ) \n Adjustment for net (gains)/losses realized and included in net income 5 ( 212 ) ( 1,337 )"
+      },
+      {
+        "score": 1.588,
+        "text": "2027 $ 6,617 \n 2028 6,044 \n 2029 5,517 \n 2030 3,815 \n 2031 756 \n Thereafter 1,412 \n Total $ 24,161 \n Note 7 \u2013 Consolidated Financial Statement Details \n The following tables show the Company\u2019s consolidated financial statement details as of September 26, 2026 and September 27, 2025 (in millions): \n Inventories \n 2026 2025 \n Components $ 10,447 $ 2,124 \n Finished goods 4,094 3,594 \n Total inventories $ 14,541 $ 5,718 \n Other Non-Current Assets \n 2026 2025 \n Deferred tax assets $ 20,379 $ 20,777"
+      },
+      {
+        "score": 0.727,
+        "text": "June 28, 2026 to August 1, 2026: \n Open market and privately negotiated purchases 27,594 $ 317.45 27,594 \n August 2, 2026 to August 29, 2026: \n May 2026 ASRs (2) \n 6,288 $ 305.29 (2) \n 6,288 \n Open market and privately negotiated purchases 26,820 $ 309.66 26,820 \n August 30, 2026 to September 26, 2026: \n Open market and privately negotiated purchases 21,065 $ 329.22 21,065 \n Total 81,767 $ 114,004"
+      },
+      {
+        "score": -5.995,
+        "text": "2026 2025 2024 \n Maturities 90 days or less: \n Proceeds from/(Repayments of) commercial paper, net $ ( 2,123 ) $ ( 5,820 ) $ 3,960 \n Maturities greater than 90 days: \n Proceeds from commercial paper \u2014 5,836 \u2014 \n Repayments of commercial paper ( 3,788 ) ( 2,048 ) \u2014 \n Proceeds from/(Repayments of) commercial paper, net ( 3,788 ) 3,788 \u2014 \n Total proceeds from/(repayments of) commercial paper, net $ ( 5,911 ) $ ( 2,032 ) $ 3,960 \n Apple Inc. | 2026 Form 10-K | 48 \n Term Debt"
+      }
+    ],
+    "verdict": "not supported",
+    "verdict_note": "Cash and cash equivalents ($36,305M) was not retrieved; the answer gives the combined $136.9B and says the separate figure is missing.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "f17",
+    "question": "What was non-current term debt at September 26, 2026?",
+    "reference_answer": "$68,208 million.",
+    "answer": "Apple\u2019s 2026 Form\u202f10\u2011K shows that, after subtracting the current portion of its term debt, the **non\u2011current portion of term debt as of September\u202f26\u202f2026 was $68,208\u202fmillion** (approximately **$68.2\u202fbillion**).\n\n*Evidence*: The debt schedule lists total term debt of $78,114\u202fmillion, a current portion of $9,906\u202fmillion, and then states \u201cNon\u2011current portion of term debt $\u202f68,208\u201d for the 2026 column\u3010aapl_10k_fy2026.txt\u3011.\n\nApple\u2019s 2026 Form\u202f10\u2011K shows that, after subtracting the current portion of its term debt, the **non\u2011current portion of term debt as of September\u202f26\u202f2026 was $68,208\u202fmillion** (approximately **$68.2\u202fbillion**).\n\n*Evidence*: The debt schedule lists total term debt of $78,114\u202fmillion, a current portion of $9,906\u202fmillion, and then states \u201cNon\u2011current portion of term debt $\u202f68,208\u201d for the 2026 column\u3010aapl_10k_fy2026.txt\u3011.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 6.69)",
+    "error": null,
+    "contexts": [
+      {
+        "score": 6.694,
+        "text": "2026 2025 \n Derivative instruments designated as accounting hedges: \n Foreign exchange contracts $ 91,774 $ 62,647 \n Interest rate contracts $ 9,500 $ 12,875 \n Derivative instruments not designated as accounting hedges: \n Foreign exchange contracts $ 112,065 $ 109,079 \n As of September 26, 2026 and September 27, 2025, the carrying amount of the Company\u2019s current and non-current term debt subject to fair value hedges was $ 9.2 billion and $ 12.6 billion, respectively. \n Accounts Receivable"
+      },
+      {
+        "score": 6.117,
+        "text": "Debt \n As of September 26, 2026, the Company had outstanding fixed-rate notes with varying maturities for an aggregate principal amount of $78.7 billion (collectively the \u201cNotes\u201d), with $10.0 billion payable within 12 months. Future interest payments associated with the Notes total $34.4 billion, with $2.4 billion payable within 12 months."
+      },
+      {
+        "score": 5.408,
+        "text": "Thereafter 45,506 \n Total term debt principal $ 78,678 \n As of September 26, 2026 and September 27, 2025, the fair value of the Company\u2019s Notes, based on Level 2 inputs, was $ 64.0 billion and $ 80.4 billion, respectively. \n Note 11 \u2013 Shareholders\u2019 Equity \n Share Repurchase Program"
+      },
+      {
+        "score": 5.029,
+        "text": "Apple Inc. | 2026 Form 10-K | 48 \n Term Debt \n The Company has outstanding Notes, which are senior unsecured obligations with interest payable in arrears. The following table provides a summary of the Company\u2019s term debt as of September 26, 2026 and September 27, 2025: \n Maturities \n (calendar year) \n 2026 2025 \n Amount \n (in millions) \n Effective\nInterest Rate Amount \n (in millions) \n Effective\nInterest Rate \n 2013 \u2013 2025 debt issuances: \n Fixed-rate 0.500 % \u2013 4.850 % notes \n 2026 \u2013 2062"
+      },
+      {
+        "score": 4.493,
+        "text": "As of September 26, 2026, the Company had $ 644 million of fixed payment obligations under additional leases, primarily for corporate facilities and retail space, that had not yet commenced. These leases are expected to commence between 2027 and 2029, with lease terms ranging from 1 year to 20 years. \n Note 10 \u2013 Debt \n Commercial Paper"
+      }
+    ],
+    "verdict": "not supported",
+    "verdict_note": "The answer states $68,208M from a term-debt schedule that was not in the retrieved chunks; the two numbers it derives it from are also absent from them.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "f18",
+    "question": "How much did the company pay for property, plant and equipment in fiscal 2026?",
+    "reference_answer": "$9,041 million.",
+    "answer": "The 10\u2011K excerpt you provided does **not** give a separate \u201ccapital\u2011expenditures\u201d (or \u201cproperty, plant and equipment purchases\u201d) line for fiscal 2026. The only PP&E\u2011related numbers that appear are:\n\n| Item | FY\u202f2026 | FY\u202f2025 |\n|------|---------|---------|\n| **Gross PP&E** (by major asset class) | **$129,935\u202fmillion** | $125,848\u202fmillion |\n| **Accumulated depreciation** | **$(77,851)\u202fmillion** | $(76,014)\u202fmillion |\n| **Depreciation expense** (PP&E) | **$8.7\u202fbillion** | $8.0\u202fbillion |\n\nFrom these figures we can calculate the **change in gross PP&E**:\n\n\\[\n\\text{Increase in gross PP&E}=129{,}935-125{,}848 = \\mathbf{4{,}087\\;million}\n\\]\n\nThis $4.087\u202fbillion reflects the net addition to the gross PP&E balance (i.e., purchases\u202f\u2013\u202fdisposals). Because the filing excerpt does not disclose any disposals (or a separate \u201ccapital expenditures\u201d line), we cannot isolate the total amount the company actually **paid** for PP&E during FY\u202f2026.\n\n**What is missing?**  \n- A disclosed \u201ccapital expenditures\u201d or \u201cproperty, plant and equipment purchases\u201d amount for FY\u202f2026.  \n- Information on any PP&E disposals (if any) that would allow us to adjust the $4.087\u202fbillion net increase to a gross purchase figure.\n\n**Bottom line:** Based on the available data, the only concrete figure related to PP&E spending is the **$4.087\u202fbillion increase in gross PP&E**, but the exact amount paid (capital expenditures) for PP&E in fiscal 2026 cannot be determined from the provided excerpts.\n\nThe 10\u2011K excerpt you provided does **not** give a separate \u201ccapital\u2011expenditures\u201d (or \u201cproperty, plant and equipment purchases\u201d) line for fiscal 2026. The only PP&E\u2011related numbers that appear are:\n\n| Item | FY\u202f2026 | FY\u202f2025 |\n|------|---------|---------|\n| **Gross PP&E** (by major asset class) | **$129,935\u202fmillion** | $125,848\u202fmillion |\n| **Accumulated depreciation** | **$(77,851)\u202fmillion** | $(76,014)\u202fmillion |\n| **Depreciation expense** (PP&E) | **$8.7\u202fbillion** | $8.0\u202fbillion |\n\nFrom these figures we can calculate the **change in gross PP&E**:\n\n\\[\n\\text{Increase in gross PP&E}=129{,}935-125{,}848 = \\mathbf{4{,}087\\;million}\n\\]\n\nThis $4.087\u202fbillion reflects the net addition to the gross PP&E balance (i.e., purchases\u202f\u2013\u202fdisposals). Because the filing excerpt does not disclose any disposals (or a separate \u201ccapital expenditures\u201d line), we cannot isolate the total amount the company actually **paid** for PP&E during FY\u202f2026.\n\n**What is missing?**  \n- A disclosed \u201ccapital expenditures\u201d or \u201cproperty, plant and equipment purchases\u201d amount for FY\u202f2026.  \n- Information on any PP&E disposals (if any) that would allow us to adjust the $4.087\u202fbillion net increase to a gross purchase figure.\n\n**Bottom line:** Based on the available data, the only concrete figure related to PP&E spending is the **$4.087\u202fbillion increase in gross PP&E**, but the exact amount paid (capital expenditures) for PP&E in fiscal 2026 cannot be determined from the provided excerpts.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 7.95)",
+    "error": null,
+    "contexts": [
+      {
+        "score": 7.952,
+        "text": "Note 5 \u2013 Property, Plant and Equipment \n The following table shows the Company\u2019s gross property, plant and equipment by major asset class and accumulated depreciation as of September 26, 2026 and September 27, 2025 (in millions): \n 2026 2025 \n Land and buildings $ 29,413 $ 27,337 \n Machinery, equipment and internal-use software \n 84,379 83,420 \n Leasehold improvements 16,143 15,091 \n Gross property, plant and equipment 129,935 125,848 \n Accumulated depreciation \n ( 77,851 ) ( 76,014 )"
+      },
+      {
+        "score": 7.722,
+        "text": "Accumulated depreciation \n ( 77,851 ) ( 76,014 ) \n Total property, plant and equipment, net $ 52,084 $ 49,834 \n Depreciation expense on property, plant and equipment was $ 8.7 billion, $ 8.0 billion and $ 8.2 billion during 2026, 2025 and 2024, respectively. \n Apple Inc. | 2026 Form 10-K | 42 \n Note 6 \u2013 Intangible Assets \n The following table summarizes the components of intangible asset balances as of September 26, 2026 and September 27, 2025 (in millions): \n 2026 2025 \n Gross\nIntangible"
+      },
+      {
+        "score": 2.834,
+        "text": "As of September 26, 2026, the Company had $ 644 million of fixed payment obligations under additional leases, primarily for corporate facilities and retail space, that had not yet commenced. These leases are expected to commence between 2027 and 2029, with lease terms ranging from 1 year to 20 years. \n Note 10 \u2013 Debt \n Commercial Paper"
+      },
+      {
+        "score": 1.885,
+        "text": "2027 $ 6,617 \n 2028 6,044 \n 2029 5,517 \n 2030 3,815 \n 2031 756 \n Thereafter 1,412 \n Total $ 24,161 \n Note 7 \u2013 Consolidated Financial Statement Details \n The following tables show the Company\u2019s consolidated financial statement details as of September 26, 2026 and September 27, 2025 (in millions): \n Inventories \n 2026 2025 \n Components $ 10,447 $ 2,124 \n Finished goods 4,094 3,594 \n Total inventories $ 14,541 $ 5,718 \n Other Non-Current Assets \n 2026 2025 \n Deferred tax assets $ 20,379 $ 20,777"
+      },
+      {
+        "score": 1.181,
+        "text": "As of September 26, 2026 and September 27, 2025, the Company had total deferred revenue of $ 14.8 billion and $ 13.7 billion, respectively. As of September 26, 2026, the Company expects 65 % of total deferred revenue to be realized in less than a year, 22 % within one-to-two years, 11 % within two-to-three years and 2 % in greater than three years. \n Note 3 \u2013 Earnings Per Share"
+      }
+    ],
+    "verdict": "not supported",
+    "verdict_note": "Purchases of PP&E ($9,041M) was not retrieved; the answer reports gross PP&E and does not give the capex figure.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "f19",
+    "question": "What was total cost of sales in fiscal 2026?",
+    "reference_answer": "$245,232 million.",
+    "answer": "Apple reported total cost of sales of **$245,232\u202fmillion** for fiscal 2026. This figure is shown in the segment\u2011level table where the individual segment cost\u2011of\u2011sales amounts (Americas $101,321\u202fm, Europe $64,387\u202fm, Greater China $44,362\u202fm, Japan $15,203\u202fm, Rest of Asia\u202fPacific $19,959\u202fm) sum to $245,232\u202fm for the year.\n\nApple reported total cost of sales of **$245,232\u202fmillion** for fiscal 2026. This figure is shown in the segment\u2011level table where the individual segment cost\u2011of\u2011sales amounts (Americas $101,321\u202fm, Europe $64,387\u202fm, Greater China $44,362\u202fm, Japan $15,203\u202fm, Rest of Asia\u202fPacific $19,959\u202fm) sum to $245,232\u202fm for the year.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 6.24)",
+    "error": null,
+    "contexts": [
+      {
+        "score": 6.236,
+        "text": "The following tables show information by reportable segment for 2026, 2025 and 2024 (in millions): \n 2026 \n Americas Europe Greater \n China \n Japan Rest of\nAsia Pacific Corporate Total \n Net sales $ 198,083 $ 127,604 $ 82,378 $ 30,908 $ 39,861 $ \u2014 $ 478,834 \n Cost of sales ( 101,321 ) ( 64,387 ) ( 44,362 ) ( 15,203 ) ( 19,959 ) \u2014 ( 245,232 ) \n Research and development \u2014 \u2014 \u2014 \u2014 \u2014 ( 45,765 ) ( 45,765 ) \n Selling and marketing ( 10,754 ) ( 5,119 ) ( 2,690 ) ( 1,055 ) ( 1,516 ) \u2014 ( 21,134 )"
+      },
+      {
+        "score": 4.118,
+        "text": "Operating Expenses \n Operating expenses for 2026, 2025 and 2024 were as follows (dollars in millions): \n 2026 Change 2025 Change 2024 \n Research and development $ 45,765 32 % $ 34,550 10 % $ 31,370 \n Percentage of total net sales 10 % 8 % 8 % \n Selling, general and administrative $ 29,774 8 % $ 27,601 6 % $ 26,097 \n Percentage of total net sales 6 % 7 % 7 % \n Total operating expenses $ 75,539 22 % $ 62,151 8 % $ 57,467 \n Percentage of total net sales 16 % 15 % 15 % \n Research and Development"
+      },
+      {
+        "score": 3.703,
+        "text": "Apple Inc. | 2026 Form 10-K | 52 \n The following tables show net sales for 2026, 2025 and 2024 and long-lived assets as of September 26, 2026 and September 27, 2025 for countries that individually accounted for 10% or more of the respective totals, as well as aggregate amounts for the remaining countries (in millions): \n 2026 2025 2024 \n Net sales: \n U.S. $ 167,746 $ 151,790 $ 142,196 \n China (1) \n 82,378 64,377 66,952 \n Other countries 228,710 199,994 181,887"
+      },
+      {
+        "score": 3.608,
+        "text": "Apple Inc. | 2026 Form 10-K | 38 \n The following table shows disaggregated net sales, as well as the portion of total net sales that was previously deferred, for 2026, 2025 and 2024 (in millions): \n 2026 2025 2024 \n iPhone \n $ 254,098 $ 209,586 $ 201,183 \n Mac \n 37,929 33,708 29,984 \n iPad \n 27,929 28,023 26,694 \n Wearables, Home and Accessories \n 35,577 35,686 37,005 \n Services (1) \n 123,301 109,158 96,169 \n Total net sales $ 478,834 $ 416,161 $ 391,035"
+      },
+      {
+        "score": 3.539,
+        "text": "Segment Operating Performance \n The following table shows net sales by reportable segment for 2026, 2025 and 2024 (dollars in millions): \n 2026 Change 2025 Change 2024 \n Americas $ 198,083 11 % $ 178,353 7 % $ 167,045 \n Europe 127,604 15 % 111,032 10 % 101,328 \n Greater China 82,378 28 % 64,377 (4) % 66,952 \n Japan 30,908 8 % 28,703 15 % 25,052 \n Rest of Asia Pacific 39,861 18 % 33,696 10 % 30,658 \n Total net sales $ 478,834 15 % $ 416,161 6 % $ 391,035 \n Americas"
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "$245,232M and the segment cost-of-sales figures that sum to it are in the retrieved table.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  },
+  {
+    "id": "f20",
+    "question": "What were the company's reportable segments in fiscal 2026?",
+    "reference_answer": "Americas, Europe, Greater China, Japan and Rest of Asia Pacific.",
+    "answer": "The 2026 Form\u202f10\u2011K lists five geographic reportable segments.\u202fAccording to the \u201cSegment Operating Performance\u201d table for fiscal 2026, the Company\u2019s reportable segments were:\n\n1. **Americas**  \n2. **Europe**  \n3. **Greater China**  \n4. **Japan**  \n5. **Rest of Asia\u202fPacific**  \n\nThese five segments are shown in the net\u2011sales breakdown for 2026 (e.g., \u201cAmericas\u202f$198,083\u202fmillion,\u201d \u201cEurope\u202f$127,604\u202fmillion,\u201d etc.)\u3010aapl_10k_fy2026.txt\u3011.\n\nThe 2026 Form\u202f10\u2011K lists five geographic reportable segments.\u202fAccording to the \u201cSegment Operating Performance\u201d table for fiscal 2026, the Company\u2019s reportable segments were:\n\n1. **Americas**  \n2. **Europe**  \n3. **Greater China**  \n4. **Japan**  \n5. **Rest of Asia\u202fPacific**  \n\nThese five segments are shown in the net\u2011sales breakdown for 2026 (e.g., \u201cAmericas\u202f$198,083\u202fmillion,\u201d \u201cEurope\u202f$127,604\u202fmillion,\u201d etc.)\u3010aapl_10k_fy2026.txt\u3011.\n\n---\nSources:\n  [1] aapl_10k_fy2026.txt (relevance: 6.01)",
+    "error": null,
+    "contexts": [
+      {
+        "score": 6.006,
+        "text": "The Company\u2019s proportion of net sales by disaggregated revenue source was generally consistent for each reportable segment (refer to Note 14, \u201cSegment Information and Geographic Data\u201d) for 2026, 2025 and 2024, except in Greater China, where iPhone revenue represented a moderately higher proportion of net sales. In addition, in 2026, Services revenue represented a moderately lower proportion of net sales in Greater China."
+      },
+      {
+        "score": 4.542,
+        "text": "Segment Operating Performance \n The following table shows net sales by reportable segment for 2026, 2025 and 2024 (dollars in millions): \n 2026 Change 2025 Change 2024 \n Americas $ 198,083 11 % $ 178,353 7 % $ 167,045 \n Europe 127,604 15 % 111,032 10 % 101,328 \n Greater China 82,378 28 % 64,377 (4) % 66,952 \n Japan 30,908 8 % 28,703 15 % 25,052 \n Rest of Asia Pacific 39,861 18 % 33,696 10 % 30,658 \n Total net sales $ 478,834 15 % $ 416,161 6 % $ 391,035 \n Americas"
+      },
+      {
+        "score": 3.31,
+        "text": "Product, Service and Software Announcements \n The Company announces new product, service and software offerings at various times during the year. Significant announcements during fiscal year 2026 included the following: \n First Quarter 2026: \n \u2022 14-inch MacBook Pro \n \u2022 iPad Pro \n \u2022 Apple Vision Pro \n Second Quarter 2026: \n \u2022 iPad Air \n \u2022 iPhone 17e \n \u2022 MacBook Neo, MacBook Air and MacBook Pro \n \u2022 AirPods Max 2 \n Third Quarter 2026:"
+      },
+      {
+        "score": 2.18,
+        "text": ". Although the reportable segments provide similar hardware and software products and similar services, each one is managed separately to better align with the location of the Company\u2019s customers and distribution partners and the unique market dynamics of each geographic region."
+      },
+      {
+        "score": 2.18,
+        "text": ". Although the reportable segments provide similar hardware and software products and similar services, each one is managed separately to better align with the location of the Company\u2019s customers and distribution partners and the unique market dynamics of each geographic region."
+      }
+    ],
+    "verdict": "supported",
+    "verdict_note": "The five segments are in the retrieved segment table.",
+    "judged_by": "manual read of the answer against the retrieved chunks"
+  }
+]
