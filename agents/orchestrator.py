@@ -126,4 +126,18 @@ class FinancialOrchestrator:
             "answer": result["final_response"],
             "sources": result["sources"],
             "sub_queries": result["sub_queries"],
+            # The chunks the answer was written from, so an answer can be
+            # judged against its own retrieved evidence.
+            "contexts": [
+                {
+                    "score": round(
+                        float(ctx.get("rerank_score", ctx.get("score", 0.0))), 3
+                    ),
+                    "chunk_type": ctx["metadata"].get("chunk_type", "prose"),
+                    "chunk_index": ctx["metadata"].get("chunk_index", -1),
+                    "table_caption": ctx["metadata"].get("table_caption", ""),
+                    "text": ctx["content"],
+                }
+                for ctx in result["retrieved_contexts"]
+            ],
         }
