@@ -153,7 +153,7 @@ Evaluation metrics include:
 The repo ships no financial documents. `data/raw/` is empty and the sample questions in `data/eval/eval_set.json` refer to filings that are not in the repository, so the corpus for this measurement is a real public filing, downloaded with `scripts/fetch_corpus.py`:
 
 * Apple Inc., Form 10-K for the fiscal year ended September 26, 2026, filed 2026-11-03, SEC EDGAR accession 0000320193-26-000026
-* 237,875 characters of plain text, ingested by the project's own chunker and embeddings into 682 chunks
+* 236,050 characters of plain text, ingested by the project's own chunker and embeddings into 691 chunks, 107 of them statement tables
 
 Inference ran against a hosted model instead of local LLaMA 3 weights, because the machine that ran this has no GPU:
 
@@ -167,22 +167,31 @@ export EMBEDDING_DEVICE=cpu
 
 Groq no longer serves the Llama 3 models this project was written for: `llama-3.3-70b-versatile`, `llama-3.1-8b-instant` and the other Llama ids are decommissioned or not enabled on the account. The hosted backend therefore runs Groq's `openai/gpt-oss-120b`. The fine-tuning path, the QLoRA notebook and the LLaMA 3 design are unchanged; only the inference backend differs.
 
-The 20 questions in `data/eval/finrag_questions.json` are answerable from that filing. `scripts/eval_orchestrator.py` runs each one through the whole pipeline (planner, retriever, reasoner, validator, synthesizer) and records the answer and the chunks it retrieved. Each answer was then read against the chunks that answer retrieved, by hand, and marked supported or not.
+### Chunking: statement tables
 
-Result: 14 of 20 answers were fully supported by the retrieved chunks. 6 were not.
+The first run of this measurement chunked the whole document with one 512-character recursive splitter, and six of the twenty answers failed. All six were figures that live in a statement table, and in every case the row carrying the figure was cut away from its label: "Total assets $ 404,548 $ 359,241" arrived as two half rows in different chunks, so a question about total assets never matched it.
+
+`rag/chunker.py` is the fix. It walks the text and groups consecutive rows of figures into table blocks, then chunks a block by rows instead of by characters. A row is never split, and every chunk repeats the table's caption and column header, so a chunk carries "CONSOLIDATED BALANCE SHEETS ... September 26, 2026 September 27, 2025" above its rows. Prose keeps the same recursive splitter as before.
+
+Nothing else changed: the same twenty questions, the same embeddings, the same `top_k`, the same reranker, the same model. The chunker was written before the re-run and was not adjusted afterwards to chase individual questions.
+
+### Result
+
+14 of 19 answers were fully supported by the chunks that answer retrieved, 2 were partly supported and 3 were not. Each answer was read against the chunks it retrieved, question by question.
+
+One question, f19 (total cost of sales), has no verdict: Groq's free tier allows 100 requests a day and the run hit that cap before f19's turn came round again, so it was never answered by the pipeline. It is not counted either way.
 
 | Question | What happened |
 | --- | --- |
-| f07 operating income | the operating income line was never retrieved, and the answer said so instead of answering |
-| f12 cash from operations | only part of the reconciliation was retrieved; the answer built an estimate of about $140.3B against the filing's $145,097M |
-| f15 total assets | the balance-sheet total was never retrieved, and the answer said so |
-| f16 cash and cash equivalents | the line was never retrieved; the answer gave the combined cash and securities figure and said the separate line was missing |
-| f17 non-current term debt | the answer stated $68,208M from a debt schedule that was not among its retrieved chunks |
-| f18 purchases of property and equipment | the cash-flow line was never retrieved; the answer reported gross PP&E instead |
+| f15 total assets | The figure is right but it was not retrieved: no chunk carries the Total assets line. The answer reached 404,548 by adding total liabilities (292,455) and total equity (112,093) from two different chunks, then said the filing has no separate Total assets line, which is false. |
+| f20 reportable segments | The five geographic segments are right, but the answer adds Corporate as a sixth reportable segment. The retrieved segment table shows Corporate only as a reconciling column. |
+| f16 cash and cash equivalents | The balance-sheet line (36,305) was not retrieved. The answer says the figure is not in the excerpt, which is honest, but the question goes unanswered. |
+| f17 non-current term debt | The balance-sheet line (68,208) was not retrieved. The answer subtracts a rounded $10.0B current portion from a rounded $78.7B principal and reports about $68.7B, which is not the filing's figure. |
+| f18 purchases of property, plant and equipment | The investing-activity line (9,041) was not retrieved. The answer says it cannot be determined, which is honest, but the question goes unanswered. |
 
-All six failures are retrieval failures on statement tables. The 512-character chunks split table rows away from their labels, so balance-sheet and cash-flow lines rarely come back. Generation stayed close to the retrieved text. Table-aware chunking is the obvious next fix, and this number would move with it.
+The remaining failures are the same kind of failure as before, one level down. The balance sheet and the cash-flow statement are wide tables that still split across two or three chunks, and the half that carries the line being asked about can lose the ranking to prose about the same subject. The obvious next lever is to keep a whole statement table in one chunk when it fits, since a balance sheet is only about 2,000 characters. That is a change to the table size budget rather than to the retrieval logic, and it has not been measured yet.
 
-Per-question verdicts and the chunks behind them are in `data/eval/finrag_results_judged.json`.
+Per-question verdicts and the chunks behind them are in `data/eval/finrag_results_judged.json`; the raw run, including every chunk each answer retrieved, is in `data/eval/finrag_results.json`. The answers are stored as the current synthesizer returns them, without the repeated reasoning rounds the earlier build printed.
 
 ## License
 
