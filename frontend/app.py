@@ -77,10 +77,11 @@ with tab_query:
                     st.markdown("#### Answer")
                     answer_parts = data["answer"].split("---")
                     main_answer = answer_parts[0].strip()
-                    st.markdown(
-                        f'<div class="answer-box">{main_answer}</div>',
-                        unsafe_allow_html=True,
-                    )
+                    # Markdown goes through st.markdown on its own: wrapping the
+                    # answer in an HTML div makes Streamlit print the asterisks
+                    # and list dashes instead of rendering them.
+                    with st.container(border=True):
+                        st.markdown(main_answer)
 
                     if data.get("sub_queries"):
                         with st.expander("Query Decomposition"):
