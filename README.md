@@ -148,6 +148,42 @@ Evaluation metrics include:
 * BERTScore
 * Faithfulness
 
+## Measured on a real filing
+
+The repo ships no financial documents. `data/raw/` is empty and the sample questions in `data/eval/eval_set.json` refer to filings that are not in the repository, so the corpus for this measurement is a real public filing, downloaded with `scripts/fetch_corpus.py`:
+
+* Apple Inc., Form 10-K for the fiscal year ended September 26, 2026, filed 2026-11-03, SEC EDGAR accession 0000320193-26-000026
+* 237,875 characters of plain text, ingested by the project's own chunker and embeddings into 682 chunks
+
+Inference ran against a hosted model instead of local LLaMA 3 weights, because the machine that ran this has no GPU:
+
+```bash
+export LLM_BACKEND=hosted
+export LLM_BASE_URL=https://api.groq.com/openai/v1
+export HOSTED_MODEL=openai/gpt-oss-120b
+export GROQ_API_KEY=...
+export EMBEDDING_DEVICE=cpu
+```
+
+Groq no longer serves the Llama 3 models this project was written for: `llama-3.3-70b-versatile`, `llama-3.1-8b-instant` and the other Llama ids are decommissioned or not enabled on the account. The hosted backend therefore runs Groq's `openai/gpt-oss-120b`. The fine-tuning path, the QLoRA notebook and the LLaMA 3 design are unchanged; only the inference backend differs.
+
+The 20 questions in `data/eval/finrag_questions.json` are answerable from that filing. `scripts/eval_orchestrator.py` runs each one through the whole pipeline (planner, retriever, reasoner, validator, synthesizer) and records the answer and the chunks it retrieved. Each answer was then read against the chunks that answer retrieved, by hand, and marked supported or not.
+
+Result: 14 of 20 answers were fully supported by the retrieved chunks. 6 were not.
+
+| Question | What happened |
+| --- | --- |
+| f07 operating income | the operating income line was never retrieved, and the answer said so instead of answering |
+| f12 cash from operations | only part of the reconciliation was retrieved; the answer built an estimate of about $140.3B against the filing's $145,097M |
+| f15 total assets | the balance-sheet total was never retrieved, and the answer said so |
+| f16 cash and cash equivalents | the line was never retrieved; the answer gave the combined cash and securities figure and said the separate line was missing |
+| f17 non-current term debt | the answer stated $68,208M from a debt schedule that was not among its retrieved chunks |
+| f18 purchases of property and equipment | the cash-flow line was never retrieved; the answer reported gross PP&E instead |
+
+All six failures are retrieval failures on statement tables. The 512-character chunks split table rows away from their labels, so balance-sheet and cash-flow lines rarely come back. Generation stayed close to the retrieved text. Table-aware chunking is the obvious next fix, and this number would move with it.
+
+Per-question verdicts and the chunks behind them are in `data/eval/finrag_results_judged.json`.
+
 ## License
 
 MIT

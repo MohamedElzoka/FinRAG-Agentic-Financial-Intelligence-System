@@ -10,6 +10,7 @@ chromadb>=0.4.24
 langchain>=0.1.20
 langchain-community>=0.0.38
 langgraph>=0.0.55
+openai>=1.30.0
 langchain-huggingface>=0.0.3
 fastapi>=0.111.0
 uvicorn>=0.29.0
