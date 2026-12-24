@@ -1,4 +1,5 @@
 import logging
+import re
 from typing import List, Dict, Any, Tuple
 
 logger = logging.getLogger(__name__)
@@ -11,10 +12,42 @@ class SynthesizerAgent:
         reasoning_outputs: List[str],
         contexts: List[Dict[str, Any]],
     ) -> Tuple[str, List[Dict[str, Any]]]:
-        combined_reasoning = "\n\n".join(reasoning_outputs)
+        combined_reasoning = self._merge_reasoning(reasoning_outputs)
         sources = self._extract_sources(contexts)
         response = self._format_response(query, combined_reasoning, sources)
         return response, sources
+
+    def _merge_reasoning(self, reasoning_outputs: List[str]) -> str:
+        """One answer, not one block per reasoning round.
+
+        The validator can send a question back through the reasoner more than
+        once, so reasoning_outputs often holds the same analysis several times
+        over. Keep the first copy of each block and drop paragraphs that already
+        appeared, so the answer reads once instead of repeating itself.
+        """
+        blocks = [r.strip() for r in reasoning_outputs if r and r.strip()]
+        seen_blocks = set()
+        kept_blocks = []
+        for block in blocks:
+            key = re.sub(r"\W+", " ", block.lower()).strip()[:300]
+            if key in seen_blocks:
+                continue
+            seen_blocks.add(key)
+            kept_blocks.append(block)
+
+        seen_paragraphs = set()
+        paragraphs = []
+        for block in kept_blocks:
+            for paragraph in block.split("\n\n"):
+                text = paragraph.strip()
+                if not text:
+                    continue
+                key = re.sub(r"\W+", " ", text.lower()).strip()[:300]
+                if key in seen_paragraphs:
+                    continue
+                seen_paragraphs.add(key)
+                paragraphs.append(text)
+        return "\n\n".join(paragraphs)
 
     def _format_response(
         self,
