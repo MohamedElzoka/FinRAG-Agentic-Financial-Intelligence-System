@@ -10,7 +10,7 @@ import docx
 import chromadb
 from chromadb.config import Settings
 from sentence_transformers import SentenceTransformer
-from langchain.text_splitter import RecursiveCharacterTextSplitter
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 from tqdm import tqdm
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s | %(levelname)s | %(message)s")
@@ -73,9 +73,10 @@ def ingest_documents(docs_dir: str, config_path: str = "configs/rag_config.yaml"
     config = load_config(config_path)
 
     logger.info("Loading embedding model...")
+    device = os.getenv("EMBEDDING_DEVICE", config["embeddings"].get("device", "cpu"))
     embedder = SentenceTransformer(
         config["embeddings"]["model_name"],
-        device=config["embeddings"].get("device", "cpu"),
+        device=device,
     )
 
     logger.info("Connecting to ChromaDB...")

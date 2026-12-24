@@ -1,3 +1,4 @@
+import os
 import yaml
 import logging
 from typing import List, Dict, Any, Optional
@@ -14,9 +15,12 @@ class FinancialRetriever:
         with open(config_path, "r") as f:
             self.config = yaml.safe_load(f)
 
+        device = os.getenv(
+            "EMBEDDING_DEVICE", self.config["embeddings"].get("device", "cpu")
+        )
         self.embedder = SentenceTransformer(
             self.config["embeddings"]["model_name"],
-            device=self.config["embeddings"].get("device", "cpu"),
+            device=device,
         )
 
         self.reranker = None
