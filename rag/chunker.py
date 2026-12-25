@@ -83,10 +83,21 @@ def _table_blocks(lines: List[str], min_rows: int) -> List[tuple]:
 
 
 def _split_rows(
-    rows: List[str], caption: List[str], budget: int
+    rows: List[str], caption: List[str], budget: int, max_whole: int = 0
 ) -> List[Dict[str, object]]:
-    """Group table rows into chunks that fit the budget, header repeated."""
+    """Group table rows into chunks that fit the budget, header repeated.
+
+    A statement table that fits inside max_whole characters stays in one
+    chunk: a balance sheet or a cash-flow statement is one statement, and
+    splitting it in half is what puts a total in a different chunk from the
+    line it totals. Longer tables are grouped by row with the header repeated.
+    """
     caption_text = "\n".join(caption)
+    whole_length = len(caption_text) + sum(len(row) + 1 for row in rows)
+    if max_whole and whole_length <= max_whole:
+        body = "\n".join(rows)
+        text = f"{caption_text}\n{body}" if caption_text else body
+        return [{"text": text, "row_start": 0, "row_end": len(rows)}]
     column_header = [row for row in rows[:2]] if len(rows) > 2 else []
     header_text = "\n".join(caption + column_header)
     groups: List[Dict[str, object]] = []
@@ -131,6 +142,7 @@ def chunk_document(text: str, config: Dict) -> List[Dict[str, object]]:
     overlap = chunking.get("chunk_overlap", 64)
     separators = chunking.get("separators", ["\n\n", "\n", ". ", " "])
     table_budget = chunking.get("table_chunk_chars", 1200)
+    table_max_whole = chunking.get("table_max_chars", 2600)
     min_rows = chunking.get("table_min_rows", 3)
 
     splitter = RecursiveCharacterTextSplitter(
@@ -160,7 +172,7 @@ def chunk_document(text: str, config: Dict) -> List[Dict[str, object]]:
         rows = [lines[i] for i in range(start, end)]
         caption_text = " ".join(caption)
 
-        for group in _split_rows(rows, caption, table_budget):
+        for group in _split_rows(rows, caption, table_budget, table_max_whole):
             pieces.append(
                 {
                     "text": group["text"],
