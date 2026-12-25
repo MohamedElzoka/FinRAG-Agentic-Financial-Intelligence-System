@@ -105,7 +105,7 @@ class FinancialReasonerAgent:
         self,
         query: str,
         contexts: List[Dict[str, Any]],
-        max_context_chars: int = 3000,
+        max_context_chars: int = int(os.getenv("REASONER_MAX_CONTEXT_CHARS", "14000")),
     ) -> str:
         context_text = self._format_contexts(contexts, max_context_chars)
         prompt = REASONING_PROMPT.format(context=context_text, query=query)
@@ -127,6 +127,13 @@ class FinancialReasonerAgent:
         return (response.choices[0].message.content or "").strip()
 
     def _format_contexts(self, contexts: List[Dict], max_chars: int) -> str:
+        """Put the retrieved chunks in front of the model.
+
+        The retriever returns five chunks; a 3000-character budget fitted only
+        the first two once table chunks grew, so an answer could say a figure
+        was not stated while it sat in chunk three. The default now covers
+        every retrieved chunk at its normal size.
+        """
         parts = []
         total = 0
         for ctx in contexts:
