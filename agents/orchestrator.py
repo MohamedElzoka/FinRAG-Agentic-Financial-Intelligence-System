@@ -18,6 +18,7 @@ class AgentState(TypedDict):
     retrieved_contexts: Annotated[List[Dict], operator.add]
     reasoning_outputs: Annotated[List[str], operator.add]
     validation_passed: bool
+    retry_count: int
     final_response: str
     sources: List[Dict[str, Any]]
     error: str
@@ -50,9 +51,11 @@ class FinancialOrchestrator:
             self._should_retry,
             {
                 "synthesize": "synthesizer",
-                "retry": "retriever",
+                "retry": "retry_counter",
             },
         )
+        workflow.add_node("retry_counter", self._count_retry)
+        workflow.add_edge("retry_counter", "retriever")
         workflow.add_edge("reasoner", "validator")
         workflow.add_edge("synthesizer", END)
 
@@ -65,9 +68,15 @@ class FinancialOrchestrator:
 
     def _retrieve_node(self, state: AgentState) -> AgentState:
         logger.info(f"Retrieving context for {len(state['sub_queries'])} sub-queries")
+        # A retry has to bring back something the first pass did not: the same
+        # query over the same index returns the same chunks, so widen the net
+        # instead of asking again.
+        top_k = None
+        if state.get("retry_count", 0) > 0:
+            top_k = self.retriever.retriever.config["retrieval"]["top_k"] + 5
         all_contexts = []
         for sq in state["sub_queries"]:
-            contexts = self.retriever.retrieve(sq)
+            contexts = self.retriever.retrieve(sq, top_k=top_k)
             all_contexts.extend(contexts)
         unique_contexts = self._deduplicate_contexts(all_contexts)
         return {**state, "retrieved_contexts": unique_contexts}
@@ -97,8 +106,19 @@ class FinancialOrchestrator:
         )
         return {**state, "final_response": response, "sources": sources}
 
+    def _count_retry(self, state: AgentState) -> AgentState:
+        return {**state, "retry_count": state.get("retry_count", 0) + 1}
+
     def _should_retry(self, state: AgentState) -> str:
-        return "synthesize" if state["validation_passed"] else "retry"
+        """One retry at most.
+
+        The validator's retry used to loop to the graph recursion limit, and
+        each round re-ran the same retrieval, so it could not change the answer
+        while it did spend another model call per round.
+        """
+        if state["validation_passed"] or state.get("retry_count", 0) >= 1:
+            return "synthesize"
+        return "retry"
 
     def _deduplicate_contexts(self, contexts: List[Dict]) -> List[Dict]:
         seen = set()
@@ -117,6 +137,7 @@ class FinancialOrchestrator:
             retrieved_contexts=[],
             reasoning_outputs=[],
             validation_passed=False,
+            retry_count=0,
             final_response="",
             sources=[],
             error="",
