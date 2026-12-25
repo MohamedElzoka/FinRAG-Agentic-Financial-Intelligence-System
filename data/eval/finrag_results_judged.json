@@ -3,9 +3,9 @@
     "id": "f01",
     "question": "What were total net sales in fiscal 2026 and how much did they grow year over year?",
     "reference_answer": "$478,834 million, up 15% from $416,161 million in fiscal 2025.",
-    "answer": "Based on the provided Consolidated Statements of Operations and Segment Operating Performance data, Apple's total net sales for fiscal year 2026 were **$478,834 million**.\n\nTo determine the year-over-year growth, we compare this figure to the total net sales for fiscal year 2025, which were **$416,161 million**. The absolute increase in sales is $62,673 million ($478,834 million - $416,161 million). Calculating the percentage growth:\n\n$$ \\frac{478,834 - 416,161}{416,161} \\times 100 \\approx 15.06\\% $$\n\nThis calculation aligns with the **15%** growth rate explicitly reported in the \"Segment Operating Performance\" table for total net sales in 2026.\n\n**Answer:**\n*   **Total Net Sales (FY2026):** $478,834 million\n*   **Year-over-Year Growth:** 15% (an increase of approximately $62.7 billion)",
+    "answer": "Based on the provided financial documents, here is the analysis of Apple Inc.'s total net sales for fiscal 2026:\n\n**Total Net Sales in Fiscal 2026**\nAccording to the \"CONSOLIDATED STATEMENTS OF OPERATIONS\" and the \"Products and Services Performance\" tables, Apple’s total net sales for the fiscal year ended September 26, 2026, were **$478,834 million** (approximately $478.8 billion).\n\n**Year-Over-Year Growth**\nTo determine the year-over-year growth, we compare the fiscal 2026 total net sales to the fiscal 2025 total net sales:\n*   **Fiscal 2026 Total Net Sales:** $478,834 million\n*   **Fiscal 2025 Total Net Sales:** $416,161 million\n\nThe \"Segment Operating Performance\" and \"Products and Services Performance\" tables explicitly state the change for 2026 as **15%**.\n\nWe can verify this calculation:\n$$ \\frac{478,834 - 416,161}{416,161} \\times 100 \\approx 15.06\\% $$\n\n**Conclusion**\n*   **Total Net Sales (FY2026):** $478,834 million\n*   **Year-Over-Year Growth:** 15%",
     "verdict": "supported",
-    "reason": "Total net sales 478,834 / 416,161 are in the retrieved statements-of-operations chunk; the 15% is in the retrieved segment table and the answer's own 15.06% calculation agrees.",
+    "reason": "Total net sales 478,834 / 416,161 are in the retrieved statements-of-operations chunk and the 15% change is in the retrieved segment table.",
     "retrieved_context_count": 5,
     "contexts": [
       {
@@ -49,7 +49,7 @@
     "id": "f02",
     "question": "How much did iPhone net sales grow in fiscal 2026?",
     "reference_answer": "iPhone net sales were $254,098 million, up 21% from $209,586 million.",
-    "answer": "Based on the provided financial data from Apple Inc.'s 2026 Form 10-K, iPhone net sales grew by **$44,512 million** (or approximately **$44.5 billion**) in fiscal 2026.\n\nThis growth is calculated as follows:\n*   **Fiscal 2026 iPhone Net Sales:** $254,098 million\n*   **Fiscal 2025 iPhone Net Sales:** $209,586 million\n*   **Absolute Increase:** $254,098 million - $209,586 million = **$44,512 million**\n\nThe document also explicitly states that this represents a **21%** increase compared to the prior year, driven by higher net sales of Pro models.",
+    "answer": "Based on the provided financial data from Apple Inc.'s 2026 Form 10-K, iPhone net sales grew by **$44,512 million** (or approximately **$44.5 billion**) in fiscal 2026.\n\nHere are the specific figures supporting this calculation:\n*   **Fiscal 2026 iPhone Net Sales:** $254,098 million\n*   **Fiscal 2025 iPhone Net Sales:** $209,586 million\n*   **Year-over-Year Growth:** $254,098 million - $209,586 million = **$44,512 million**\n\nThe document also notes that this represents a **21% increase** compared to the previous year, driven by higher net sales of Pro models.",
     "verdict": "supported",
     "reason": "iPhone 254,098 / 209,586 and the 21% change sit on one retrieved table row.",
     "retrieved_context_count": 5,
@@ -141,9 +141,9 @@
     "id": "f04",
     "question": "What was the total gross margin percentage in fiscal 2026 compared with 2025?",
     "reference_answer": "48.8% in 2026 versus 46.9% in 2025.",
-    "answer": "Based on the provided financial data from Apple Inc.'s 2026 Form 10-K, the total gross margin percentage for fiscal 2026 was **48.8%**, compared to **46.9%** in fiscal 2025.\n\nThis represents an increase of **1.9 percentage points** year-over-year. The document attributes this improvement primarily to a different mix of services and higher Services net sales, partially offset by higher costs.",
-    "verdict": "partly_supported",
-    "reason": "Both percentages (48.8% / 46.9%) are in the retrieved gross-margin table, but the answer credits the improvement to a different mix of services, which the retrieved text says about the Services margin, not the total.",
+    "answer": "Based on the provided financial data from Apple Inc.'s 2026 Form 10-K, the total gross margin percentage for fiscal 2026 was **48.8%**, compared to **46.9%** in fiscal 2025.\n\nThis represents an increase of **1.9 percentage points** year-over-year. The document attributes this improvement primarily to higher Services net sales and a different mix of services, as well as product mix and tariff refunds, which were partially offset by higher costs.",
+    "verdict": "supported",
+    "reason": "Both percentages are in the retrieved gross-margin table, and the drivers the answer gives are the filing's own attributions in the retrieved Products and Services gross-margin paragraphs.",
     "retrieved_context_count": 5,
     "contexts": [
       {
@@ -187,7 +187,7 @@
     "id": "f05",
     "question": "What was the Services gross margin percentage in fiscal 2026?",
     "reference_answer": "76.2% in 2026, up from 75.4% in 2025.",
-    "answer": "Based on the provided financial data from Apple Inc.'s 2026 Form 10-K, the **Services gross margin percentage in fiscal 2026 was 76.2%**.\n\nThis figure is explicitly stated in the \"Gross Margin\" table, which compares 2026, 2025, and 2024 performance. The table shows:\n*   **2026 Services Gross Margin Percentage:** 76.2%\n*   **2025 Services Gross Margin Percentage:** 75.4%\n*   **2024 Services Gross Margin Percentage:** 73.9%\n\nThe document notes that the increase in the Services gross margin percentage during 2026 compared to 2025 was primarily due to a different mix of services, partially offset by higher costs.",
+    "answer": "Based on the provided financial data from Apple Inc.'s 2026 Form 10-K, the **Services gross margin percentage in fiscal 2026 was 76.2%**.\n\nThis figure is explicitly stated in the \"Gross Margin\" table, which lists the gross margin percentage for Services as 76.2% for 2026, compared to 75.4% in 2025 and 73.9% in 2024. The document notes that this increase was primarily due to a different mix of services, partially offset by higher costs.",
     "verdict": "supported",
     "reason": "Services gross margin percentage 76.2% / 75.4% / 73.9% is a retrieved table row.",
     "retrieved_context_count": 5,
@@ -233,7 +233,7 @@
     "id": "f06",
     "question": "What was research and development expense in fiscal 2026 and how did it change?",
     "reference_answer": "$45,765 million, up from $34,550 million in 2025.",
-    "answer": "Based on the provided financial documents, Apple Inc.'s Research and Development (R&D) expense for fiscal 2026 was **$45,765 million**.\n\nThis represents a **32% increase** compared to the fiscal 2025 R&D expense of $34,550 million. The document attributes this significant rise primarily to higher infrastructure-related costs, specifically investments in artificial intelligence, as well as increased headcount-related expenses. Additionally, R&D expenses accounted for **10%** of total net sales in 2026, up from 8% in both 2025 and 2024.",
+    "answer": "Based on the provided financial documents, Apple Inc.'s Research and Development (R&D) expense for fiscal 2026 was **$45,765 million**.\n\nThis represents a **32% increase** compared to the fiscal 2025 R&D expense of $34,550 million. The document attributes this significant rise primarily to higher infrastructure-related costs, specifically investments in artificial intelligence, as well as increased headcount-related expenses. Additionally, R&D expenses accounted for **10% of total net sales** in 2026, up from 8% in both 2025 and 2024.",
     "verdict": "supported",
     "reason": "R&D 45,765 / 34,550, the 32% change and the 10%-of-net-sales line are in the retrieved operating-expenses table.",
     "retrieved_context_count": 4,
@@ -272,10 +272,10 @@
     "id": "f07",
     "question": "What was operating income in fiscal 2026?",
     "reference_answer": "$158,063 million.",
-    "answer": "Based on the provided context, **operating income for fiscal 2026 is not explicitly stated**, and the context does not contain sufficient information to calculate it directly.\n\nHere is the breakdown of why the information is missing:\n\n1.  **Missing Net Sales Figure**: The \"Operating Expenses\" section provides total operating expenses for 2026 as **$75,539 million** and states this represents **16%** of total net sales. However, the actual dollar amount for **Total Net Sales** for fiscal 2026 is not provided in the text. Without the net sales figure, operating income (Net Sales - Operating Expenses) cannot be calculated.\n2.  **Missing Operating Income Line Item**: The \"Consolidated Statements of Cash Flows\" provides **Net Income** of **$132,175 million** for 2026, but it does not list Operating Income. While Net Income is a component of the income statement, it is not equivalent to Operating Income (which excludes interest, taxes, and other non-operating items).\n\n**Available Data Points for Fiscal 2026:**\n*   Total Operating Expenses: $75,539 million\n*   Net Income: $132,175 million\n*   Operating Expenses as % of Net Sales: 16%\n\nTo determine operating income, the **Total Net Sales** for fiscal 2026 would be required.\n\nBased on the provided context, **operating income for fiscal 2026 is not explicitly stated**, and the context does not contain sufficient information to calculate it directly because **total net sales (revenue) for fiscal 2026 is missing**.\n\nHere is the breakdown of the available data and the missing component:\n\n1.  **Available Data (Fiscal 2026):**\n    *   **Total Operating Expenses:** $75,539 million (from the \"Operating Expenses\" table).\n    *   **Net Income:** $132,175 million (from the \"Consolidated Statements of Cash Flows\").\n    *   **Operating Expenses as % of Total Net Sales:** 16% (from the \"Operating Expenses\" table).\n\n2.  **Missing Data:**\n    *   **Total Net Sales (Revenue):** The context provides the *percentage* of net sales that operating expenses represent (16%), but it does **not** provide the absolute dollar amount of total net sales for fiscal 2026.\n\n3.  **Why it cannot be calculated from the provided text:**\n    *   Operating Income = Total Net Sales − Total Operating Expenses.\n    *   While we know Total Operating Expenses ($75,539 million) and that this equals 16% of Total Net Sales, we can theoretically derive Total Net Sales ($75,539 / 0.16 ≈ $472,118.75 million) and then calculate Operating Income ($472,118.75 − $75,539 ≈ $396,579.75 million). **However**, this derivation relies on the assumption that the 16% figure is precise and not rounded, and more importantly, the prompt asks for a factual answer based on the context. The context does not explicitly state the revenue figure or the operating income figure. In financial analysis, relying on reverse-engineering from rounded percentages is not considered precise or factual without the underlying revenue line item.\n\n**Conclusion:**\nThe context **does not contain sufficient information** to state the exact operating income for fiscal 2026 because the **total net sales** figure is not provided in the excerpts. The operating income figure itself is also not directly listed in the provided text.",
-    "verdict": "not_supported",
-    "reason": "The operating income line (158,063) was retrieved, but it sits in the third chunk and the reasoner's 3000-character context window only fit the first two. The answer says operating income is not stated.",
-    "retrieved_context_count": 10,
+    "answer": "Based on the **Consolidated Statements of Operations** provided in the context, the operating income for the fiscal year ended September 26, 2026, was **$158,063 million**.\n\nThis figure is derived from the following calculation shown in the document:\n*   **Gross Margin:** $233,602 million\n*   **Less Total Operating Expenses:** $75,539 million\n*   **Operating Income:** $158,063 million\n\nThis represents an increase from the $133,050 million reported in fiscal 2025.",
+    "verdict": "supported",
+    "reason": "The operating income line (158,063) is in the statements-of-operations chunk, which now reaches the model; the answer reads it and cross-checks it as gross margin less operating expenses.",
+    "retrieved_context_count": 5,
     "contexts": [
       {
         "score": 3.923,
@@ -311,41 +311,6 @@
         "chunk_index": 523,
         "table_caption": "Income Before Provision for Income Taxes",
         "text": "Income Before Provision for Income Taxes\n Income before provision for income taxes for 2026, 2025 and 2024 consisted of the following (in millions): \n 2026 2025 2024 \n Domestic $ 63,732 $ 50,722 $ 46,169 \n Foreign 95,505 82,007 77,316 "
-      },
-      {
-        "score": -0.411,
-        "chunk_type": "prose",
-        "chunk_index": 574,
-        "table_caption": "",
-        "text": ". Operating income for each segment consists of net sales to third parties, related cost of sales, and operating expenses directly attributable to the segment. The information provided to the CODM for purposes of making decisions and assessing segment performance excludes asset information."
-      },
-      {
-        "score": -1.241,
-        "chunk_type": "table",
-        "chunk_index": 396,
-        "table_caption": "Segment Operating Performance",
-        "text": "Segment Operating Performance\n The following table shows net sales by reportable segment for 2026, 2025 and 2024 (dollars in millions): \n 2026 Change 2025 Change 2024 \n Americas $ 198,083 11 % $ 178,353 7 % $ 167,045 \n Europe 127,604 15 % 111,032 10 % 101,328 \n Greater China 82,378 28 % 64,377 (4) % 66,952 \n Japan 30,908 8 % 28,703 15 % 25,052 \n Rest of Asia Pacific 39,861 18 % 33,696 10 % 30,658 \n Total net sales $ 478,834 15 % $ 416,161 6 % $ 391,035 "
-      },
-      {
-        "score": -1.375,
-        "chunk_type": "prose",
-        "chunk_index": 515,
-        "table_caption": "",
-        "text": "Other Current Liabilities \n 2026 2025 \n Income taxes payable $ 5,287 $ 13,016 \n Accrued distribution and marketing"
-      },
-      {
-        "score": -1.85,
-        "chunk_type": "table",
-        "chunk_index": 409,
-        "table_caption": "Apple Inc. | 2026 Form 10-K | 27 Provision for Income Taxes",
-        "text": "Apple Inc. | 2026 Form 10-K | 27\nProvision for Income Taxes\n Provision for income taxes and effective tax rate for 2026, 2025 and 2024 were as follows (dollars in millions): \n 2026 2025 2024 \n Provision for income taxes $ 27,062 $ 20,719 $ 29,749 \n Effective tax rate 17.0 % 15.6 % 24.1 % \n The Company’s effective tax rate for 2026 was higher compared to 2025 primarily due to a higher effective tax rate on foreign earnings, the impact of foreign currency loss regulations issued by the U.S. Department of the Treasury in December 2024, and the tax impact from foreign currency revaluations in the first quarter of 2025 related to the State Aid Decision (refer to Note 8, “Income Taxes” in the Notes to Consolidated Financial Statements in Part II, Item 8 of this Form 10-K), partially offset by the impact of changes in valuation allowance. "
-      },
-      {
-        "score": -2.125,
-        "chunk_type": "prose",
-        "chunk_index": 408,
-        "table_caption": "",
-        "text": "Research and Development \n R&D expense increased during 2026 compared to 2025 primarily due to higher infrastructure-related costs, including investments in artificial intelligence, and headcount-related expenses. \n Selling, General and Administrative \n Selling, general and administrative expense increased during 2026 compared to 2025. The increase was driven by various factors, none of which were significant individually or in the aggregate. \n Apple Inc. | 2026 Form 10-K | 27 \n Provision for Income Taxes"
       }
     ]
   },
@@ -353,9 +318,9 @@
     "id": "f08",
     "question": "What were net income and diluted earnings per share in fiscal 2026?",
     "reference_answer": "Net income $132,175 million; diluted EPS $8.98.",
-    "answer": "Based on the Consolidated Statements of Operations for the fiscal year ended September 26, 2026, the specific financial figures are as follows:\n\n*   **Net Income:** $132,175 million\n*   **Diluted Earnings Per Share (EPS):** $8.98\n\nThese figures are explicitly listed in the \"Net income\" and \"Earnings per share: Diluted\" rows for the column corresponding to the year ended September 26, 2026.",
+    "answer": "Based on the **Consolidated Statements of Operations** provided in the context for the fiscal year ended September 26, 2026:\n\n*   **Net Income:** $132,175 million\n*   **Diluted Earnings Per Share (EPS):** $8.98",
     "verdict": "supported",
-    "reason": "Net income 132,175 and diluted EPS 8.98 are in a retrieved chunk and the answer reads them correctly.",
+    "reason": "Net income 132,175 and diluted EPS 8.98 are in the retrieved statements-of-operations chunk.",
     "retrieved_context_count": 5,
     "contexts": [
       {
@@ -399,9 +364,9 @@
     "id": "f09",
     "question": "What was the provision for income taxes in fiscal 2026?",
     "reference_answer": "$27,062 million.",
-    "answer": "Based on the provided financial documents, the provision for income taxes in fiscal 2026 was **$27,062 million**.\n\nThis figure is explicitly stated in the \"Provision for Income Taxes\" table and the detailed breakdown of the provision for income taxes for 2026, 2025, and 2024. The total provision is composed of the following components (in millions):\n*   **Federal:** $11,901\n*   **State and local:** $2,373\n*   **Foreign:** $12,788\n\nThe corresponding effective tax rate for fiscal 2026 was **17.0%**.",
+    "answer": "Based on the provided financial documents, the provision for income taxes for Apple Inc. in fiscal 2026 was **$27,062 million**.\n\nThis figure is explicitly stated in the \"Provision for Income Taxes\" table and the detailed breakdown of the provision. Additionally, the document notes that this amount corresponds to an effective tax rate of **17.0%** for the year 2026, applied to income before provision for income taxes of **$159,237 million**.",
     "verdict": "supported",
-    "reason": "Provision for income taxes 27,062, the 17.0% rate and the federal/state/foreign split are in retrieved chunks.",
+    "reason": "Provision for income taxes 27,062, the 17.0% rate and the pre-tax income it applies to are in retrieved chunks.",
     "retrieved_context_count": 5,
     "contexts": [
       {
@@ -445,9 +410,9 @@
     "id": "f10",
     "question": "What were net sales in Greater China in fiscal 2026 and how much did they change?",
     "reference_answer": "$82,378 million, up 28% from $64,377 million.",
-    "answer": "Based on the provided financial data from Apple's FY2026 10-K filing, the net sales for the Greater China segment in fiscal 2026 were **$82,378 million**.\n\nThis represents a year-over-year increase of **28%** compared to fiscal 2025, when net sales in the region were $64,377 million. The document attributes this growth primarily to higher net sales of iPhone and Mac, as well as a favorable impact from the strength of the renminbi relative to the U.S. dollar.",
+    "answer": "Based on the provided financial documents, here is the analysis of net sales in Greater China for fiscal 2026:\n\n**Net Sales in Greater China (Fiscal 2026):**\n*   **$82,378 million** (or approximately $82.4 billion).\n\n**Change in Net Sales:**\n*   **Year-over-Year Increase:** Net sales increased by **28%** compared to fiscal 2025.\n*   **Absolute Increase:** The increase amounted to **$18,001 million** (calculated as $82,378 million in 2026 minus $64,377 million in 2025).\n\n**Key Drivers and Context:**\n1.  **Product Performance:** The increase was primarily driven by higher net sales of **iPhone** and **Mac**.\n2.  **Currency Impact:** The strength of the **renminbi** relative to the U.S. dollar had a **favorable** year-over-year impact on Greater China net sales during 2026.\n3.  **Revenue Mix:** In 2026, iPhone revenue represented a moderately higher proportion of net sales in Greater China, while Services revenue represented a moderately lower proportion compared to other segments.\n\n**Supporting Data from Context:**\n*   From the \"Segment Operating Performance\" table:\n    *   2026 Greater China Net Sales: **$82,378 million**\n    *   2025 Greater China Net Sales: **$64,377 million**\n    *   Reported Change: **28%**\n*   From the \"Greater China\" narrative section:\n    *   \"Greater China net sales increased during 2026 compared to 2025 primarily due to higher net sales of iPhone and Mac.\"\n    *   \"The strength in the renminbi relative to the U.S. dollar had a favorable year-over-year impact on Greater China net sales during 2026.\"",
     "verdict": "supported",
-    "reason": "Greater China 82,378, the 28% change and 64,377 are on one retrieved segment row, and the currency commentary is in a retrieved prose chunk.",
+    "reason": "Greater China 82,378, the 28% change and 64,377 are on one retrieved segment row, and the answer's 18,001 increase is that subtraction.",
     "retrieved_context_count": 5,
     "contexts": [
       {
@@ -491,7 +456,7 @@
     "id": "f11",
     "question": "Which reportable segment had the highest net sales in fiscal 2026?",
     "reference_answer": "Americas, at $198,083 million.",
-    "answer": "Based on the \"Segment Operating Performance\" table provided in the context, the net sales for each reportable segment in fiscal 2026 were as follows:\n\n*   **Americas:** $198,083 million\n*   **Europe:** $127,604 million\n*   **Greater China:** $82,378 million\n*   **Japan:** $30,908 million\n*   **Rest of Asia Pacific:** $39,861 million\n\nComparing these figures, the **Americas** segment had the highest net sales in fiscal 2026 with **$198,083 million**.",
+    "answer": "Based on the \"Segment Operating Performance\" table provided in the context, the reportable segment with the highest net sales in fiscal 2026 was the **Americas**.\n\nThe specific figures for fiscal 2026 net sales by segment are:\n*   **Americas:** $198,083 million\n*   Europe: $127,604 million\n*   Greater China: $82,378 million\n*   Rest of Asia Pacific: $39,861 million\n*   Japan: $30,908 million\n\nThe Americas segment's net sales of **$198,083 million** were the highest among all reportable segments, representing approximately 41.4% of the total net sales of $478,834 million.",
     "verdict": "supported",
     "reason": "All five segment figures are in the retrieved segment table and Americas is correctly the largest.",
     "retrieved_context_count": 5,
@@ -537,7 +502,7 @@
     "id": "f12",
     "question": "What was cash generated by operating activities in fiscal 2026?",
     "reference_answer": "$145,097 million.",
-    "answer": "Based on the Consolidated Statements of Cash Flows provided in the context, the cash generated by operating activities for the fiscal year ended September 26, 2026, was **$145,097 million**.\n\nThis figure is explicitly listed in the \"Operating activities\" section of the table under the column for the year ended September 26, 2026.",
+    "answer": "Based on the Consolidated Statements of Cash Flows provided in the context, the cash generated by operating activities for the fiscal year ended September 26, 2026, was **$145,097 million**.\n\nThis figure is explicitly listed in the \"Operating activities\" section of the cash flow statement under the column for the year ended September 26, 2026.",
     "verdict": "supported",
     "reason": "Cash generated by operating activities 145,097 is in the retrieved cash-flow chunk.",
     "retrieved_context_count": 9,
@@ -611,7 +576,7 @@
     "id": "f13",
     "question": "How much did the company spend on share repurchases during fiscal 2026?",
     "reference_answer": "$85.8 billion of its common stock.",
-    "answer": "Based on the provided context from Apple Inc.'s 2026 Form 10-K, the company spent **$85.8 billion** on share repurchases during fiscal 2026.\n\nThis figure is explicitly stated in two sections of the document:\n1.  Under the \"Share Repurchase Program\" section: \"During 2026, the Company repurchased 297 million shares of its common stock for **$85.8 billion**.\"\n2.  Under the \"Capital Return Program\" section: \"During 2026, the Company repurchased **$85.8 billion** of its common stock...\"\n\nAdditionally, the document notes that in April 2026, the company announced a new $100 billion share repurchase program, and as of September 26, 2026, the remaining availability under the previous May 2025 program was $14.0 billion. However, the total actual expenditure for the fiscal year 2026 was $85.8 billion.",
+    "answer": "Based on the provided financial documents, Apple Inc. spent **$85.8 billion** on share repurchases during fiscal 2026.\n\nThis figure is explicitly stated in two sections of the context:\n1.  Under the \"Share Repurchase Program\" section: \"During 2026, the Company repurchased 297 million shares of its common stock for **$85.8 billion**.\"\n2.  Under the \"Capital Return Program\" section: \"During 2026, the Company repurchased **$85.8 billion** of its common stock...\"\n\nAdditionally, the company paid dividends and dividend equivalents of $15.7 billion during the same period.",
     "verdict": "supported",
     "reason": "The share repurchase paragraph (297 million shares, $85.8 billion) is in a retrieved chunk.",
     "retrieved_context_count": 5,
@@ -657,7 +622,7 @@
     "id": "f14",
     "question": "What dividends and dividend equivalents did the company pay in fiscal 2026?",
     "reference_answer": "$15.7 billion; the quarterly dividend was raised from $0.26 to $0.27 per share beginning in May 2026.",
-    "answer": "Based on the provided context from Apple Inc.'s 2026 Form 10-K, the company paid **$15.7 billion** in dividends and dividend equivalents during fiscal 2026.\n\nThis figure is supported by the following specific data points in the text:\n*   The \"Capital Return Program\" section explicitly states: \"During 2026, the Company repurchased $85.8 billion of its common stock and paid dividends and dividend equivalents of **$15.7 billion**.\"\n*   The \"Consolidated Statements of Shareholders’ Equity\" table lists \"Dividends and dividend equivalents declared\" for the year ended September 26, 2026, as **$(15,704) million**, which is equivalent to $15.704 billion.\n*   The per-share amount for dividends and dividend equivalents declared in fiscal 2026 was **$1.06**.",
+    "answer": "Based on the provided context from Apple Inc.'s 2026 Form 10-K, the company paid **$15.7 billion** in dividends and dividend equivalents during fiscal 2026.\n\nThis figure is explicitly stated in the \"Capital Return Program\" section: \"During 2026, the Company repurchased $85.8 billion of its common stock and paid dividends and dividend equivalents of $15.7 billion.\"\n\nAdditionally, the \"Consolidated Statements of Shareholders’ Equity\" table confirms this amount, listing \"Dividends and dividend equivalents declared\" as **$(15,704) million** for the year ended September 26, 2026.",
     "verdict": "supported",
     "reason": "The $15.7 billion dividend language and the per-share figures are in retrieved chunks.",
     "retrieved_context_count": 5,
@@ -703,9 +668,9 @@
     "id": "f15",
     "question": "What were total assets at September 26, 2026?",
     "reference_answer": "$404,548 million.",
-    "answer": "Based on the provided Consolidated Balance Sheets from the Apple Inc. 2026 Form 10-K, the total assets as of September 26, 2026, were **$404,548 million**.\n\nThis figure is derived from the sum of:\n*   **Total current assets:** $173,857 million\n*   **Total non-current assets:** $230,691 million\n\n**Calculation:**\n$173,857 million + $230,691 million = **$404,548 million**",
+    "answer": "Based on the Consolidated Balance Sheets provided in the context, the total assets as of September 26, 2026, were **$404,548 million**.\n\nThis figure is derived from the sum of:\n*   **Total current assets:** $173,857 million\n*   **Total non-current assets:** $230,691 million\n\n**Calculation:**\n$173,857 million + $230,691 million = **$404,548 million**",
     "verdict": "supported",
-    "reason": "The balance sheet is now one retrieved chunk that carries Total assets 404,548, and the answer's cross-check against current plus non-current assets uses two more lines from the same chunk.",
+    "reason": "The balance sheet is one retrieved chunk that states Total assets 404,548, and the answer's cross-check uses current and non-current assets from the same chunk.",
     "retrieved_context_count": 5,
     "contexts": [
       {
@@ -749,9 +714,9 @@
     "id": "f16",
     "question": "What was cash and cash equivalents at September 26, 2026?",
     "reference_answer": "$36,305 million.",
-    "answer": "Based on the provided context, the specific line-item value for \"Cash and Cash Equivalents\" alone is not explicitly stated as a standalone figure in the text. However, the document provides the total balance of **cash, cash equivalents, and marketable securities**, which totaled **$136.9 billion** as of September 26, 2026.\n\nThe context includes a table header for \"Cash and Cash Equivalents\" under the 2026 column, but the actual numerical data for that specific column is not included in the provided text snippet. Therefore, while the combined total is known, the precise amount for cash and cash equivalents excluding marketable securities is missing from the provided context.\n\n**Answer:** The total of cash, cash equivalents, and marketable securities was **$136.9 billion** as of September 26, 2026. The specific value for cash and cash equivalents alone is not provided in the context.",
+    "answer": "Based on the provided context, specifically the **Liquidity and Capital Resources** section, the Company's balances of cash, cash equivalents, and marketable securities totaled **$136.9 billion** as of September 26, 2026.\n\nHowever, the question specifically asks for **cash and cash equivalents** (excluding marketable securities). The context provides a table header for \"Cash, Cash Equivalents and Marketable Securities\" but does not explicitly list the specific breakdown value for just \"Cash and Cash Equivalents\" in the text snippets provided. It only provides the combined total of cash, cash equivalents, *and* marketable securities.\n\nAdditionally, the **Consolidated Statements of Cash Flows** shows the ending balance for \"Cash, cash equivalents, and restricted cash and cash equivalents\" as **$36,305 million** (or $36.3 billion) for the year ended September 26, 2026. This figure includes restricted cash, which is distinct from the standard \"cash and cash equivalents\" line item often reported on the balance sheet, and it does not include marketable securities.\n\nSince the context does not provide a specific line item separating \"Cash and Cash Equivalents\" from \"Marketable Securities\" for the exact date of September 26, 2026, other than the combined total of $136.9 billion, the most precise figure available for the combined category is:\n\n**$136.9 billion** (for Cash, Cash Equivalents, and Marketable Securities combined).\n\nIf the question strictly requires only \"Cash and Cash Equivalents\" excluding marketable securities and restricted cash, the specific figure is **not explicitly stated** in the provided text snippets. The closest related figure is the **$36,305 million** ending balance for \"Cash, cash equivalents, and restricted cash and cash equivalents\" from the Cash Flow statement.",
     "verdict": "not_supported",
-    "reason": "Cash and cash equivalents 36,305 was retrieved, but it sits in the third chunk and the 3000-character window only fit the first two. The answer says the line is not in the excerpt.",
+    "reason": "Cash and cash equivalents 36,305 was retrieved and, with the wider context budget, reached the model in the third chunk. The answer still says the line is not in the excerpt and reports only the combined $136.9 billion figure, so it contradicts its own source.",
     "retrieved_context_count": 7,
     "contexts": [
       {
@@ -809,9 +774,9 @@
     "id": "f17",
     "question": "What was non-current term debt at September 26, 2026?",
     "reference_answer": "$68,208 million.",
-    "answer": "Based on the provided context, the document does not explicitly state a single line item labeled \"non-current term debt.\" However, it provides the total outstanding principal amount and the portion payable within 12 months, which allows for the calculation of the non-current portion.\n\nAccording to the **Debt** section:\n*   The aggregate principal amount of outstanding fixed-rate notes as of September 26, 2026, was **$78.7 billion**.\n*   Of this total, **$10.0 billion** was payable within 12 months (current portion).\n\nTo determine the non-current term debt, we subtract the current portion from the total principal:\n$$ \\$78.7 \\text{ billion} - \\$10.0 \\text{ billion} = \\$68.7 \\text{ billion} $$\n\nAdditionally, the **Future principal payments** table confirms the total term debt principal is **$78,678 million** ($78.678 billion). The payment due in 2027 (the next 12 months) is **$9,991 million** ($9.991 billion).\n$$ \\$78,678 \\text{ million} - \\$9,991 \\text{ million} = \\$68,687 \\text{ million} $$\n\nRounding to one decimal place as per the summary text, the non-current term debt is approximately **$68.7 billion**.\n\n**Answer:** The non-current term debt as of September 26, 2026, was approximately **$68.7 billion** (or precisely **$68,687 million** based on the detailed principal table).",
+    "answer": "Based on the provided context, the non-current term debt as of September 26, 2026, can be calculated by subtracting the current portion of the term debt from the total term debt principal.\n\n1.  **Total Term Debt Principal:** According to the \"Term Debt\" section and the table summarizing future principal payments, the total term debt principal as of September 26, 2026, was **$78,678 million** (or $78.7 billion).\n2.  **Current Term Debt:** The \"Debt\" section states that **$10.0 billion** (or $10,000 million) of the Notes were payable within 12 months. Additionally, the future principal payments table lists **$9,991 million** due in 2027 (the next calendar year after the fiscal year end of September 2026), which represents the current portion.\n3.  **Calculation:**\n    *   Total Term Debt: $78,678 million\n    *   Less Current Portion: $9,991 million\n    *   Non-Current Term Debt: $78,678 million - $9,991 million = **$68,687 million**\n\nTherefore, the non-current term debt at September 26, 2026, was **$68,687 million** (or approximately **$68.7 billion**).",
     "verdict": "not_supported",
-    "reason": "Non-current term debt 68,208 was never retrieved; the answer derives about $68.7 billion from rounded figures instead.",
+    "reason": "Non-current term debt 68,208 was never retrieved; the answer derives the non-current portion from rounded figures instead.",
     "retrieved_context_count": 10,
     "contexts": [
       {
@@ -890,7 +855,7 @@
     "id": "f18",
     "question": "How much did the company pay for property, plant and equipment in fiscal 2026?",
     "reference_answer": "$9,041 million.",
-    "answer": "Based on the provided context, **the specific amount the company paid for property, plant and equipment (capital expenditures) in fiscal 2026 is not explicitly stated.**\n\nThe context provides the following related data points, but not the cash outflow for acquisitions:\n1.  **Depreciation Expense:** $8.7 billion in 2026 (Note 5).\n2.  **Gross Property, Plant and Equipment:** Increased from $125,848 million in 2025 to $129,935 million in 2026 (Note 5).\n3.  **Accumulated Depreciation:** Increased from $76,014 million in 2025 to $77,851 million in 2026 (Note 5).\n\nWhile one could estimate capital expenditures using the formula:\n*   *Ending Gross PP&E = Beginning Gross PP&E + Capital Expenditures - Disposals*\n*   *$129,935 = $125,848 + CapEx - Disposals*\n\nThe context **does not provide the value of disposals or retirements** of property, plant, and equipment during fiscal 2026. Therefore, a precise figure for the amount paid cannot be calculated or extracted from the provided text.\n\n**Missing Information:**\n*   The specific line item for \"Purchases of property, plant and equipment\" or \"Capital expenditures\" from the Cash Flow Statement.\n*   The value of disposals/retirements of PP&E during the period.",
+    "answer": "Based on the provided context, the specific amount the company paid for property, plant, and equipment (capital expenditures) in fiscal 2026 is **not explicitly stated**.\n\nThe context provides the following related data points:\n*   **Gross property, plant and equipment** increased from $125,848 million in 2025 to $129,935 million in 2026.\n*   **Depreciation expense** was $8.7 billion in 2026.\n*   **Accumulated depreciation** increased from $76,014 million in 2025 to $77,851 million in 2026.\n\nWhile one could estimate capital expenditures using the formula:\n*Ending Gross PP&E = Beginning Gross PP&E + Capital Expenditures - Disposals/Write-offs*\n($129,935 = $125,848 + CapEx - Disposals)\n\nThe context does not provide the value for **disposals or write-offs**, nor does it explicitly list the \"Additions to property, plant and equipment\" or \"Capital expenditures\" line item. Therefore, the exact amount paid cannot be determined with precision from the provided text alone.",
     "verdict": "not_supported",
     "reason": "The investing-activity line (9,041) was never retrieved; the answer says it cannot be determined, which is honest but leaves the question unanswered.",
     "retrieved_context_count": 5,
@@ -936,7 +901,7 @@
     "id": "f19",
     "question": "What was total cost of sales in fiscal 2026?",
     "reference_answer": "$245,232 million.",
-    "answer": "Based on the provided context, the specific figure for **total cost of sales** in fiscal 2026 is **not available**.\n\nThe provided excerpts contain data for:\n1.  **Operating Expenses** (Research and development, Selling, general and administrative, and Total operating expenses).\n2.  **Net Sales** by segment (Americas, Europe, Greater China, Japan, Rest of Asia Pacific).\n3.  **Net Sales** by product/service category (iPhone, Mac, iPad, Wearables, Home and Accessories, Services).\n\nHowever, the context does not include the \"Cost of Sales\" line item, which is typically reported separately from Operating Expenses in the Consolidated Statements of Operations. Therefore, it is impossible to determine the total cost of sales using only the provided text.",
+    "answer": "Based on the provided context, **the total cost of sales for fiscal 2026 is not explicitly stated.**\n\nThe provided excerpts contain the following financial data:\n*   **Total Net Sales (2026):** $478,834 million\n*   **Total Operating Expenses (2026):** $75,539 million\n*   **Net Income (2026):** $132,175 million\n*   **Inventories (2026):** $14,541 million\n\nHowever, the specific line item for **Cost of Sales** (or Cost of Revenue) is missing from the provided text. While it is possible to estimate gross profit if operating income were provided, the context does not include the Income Statement section that lists Cost of Sales or Gross Profit. Therefore, the exact figure cannot be determined from the given information.",
     "verdict": "not_supported",
     "reason": "The statements-of-operations chunk carrying Total cost of sales 245,232 was not retrieved; the answer says the figure is not available.",
     "retrieved_context_count": 5,
@@ -982,7 +947,7 @@
     "id": "f20",
     "question": "What were the company's reportable segments in fiscal 2026?",
     "reference_answer": "Americas, Europe, Greater China, Japan and Rest of Asia Pacific.",
-    "answer": "Based on the provided context from the Apple 10-K for fiscal year 2026, the company's reportable segments are:\n\n1.  **Americas**\n2.  **Europe**\n3.  **Greater China**\n4.  **Japan**\n5.  **Rest of Asia Pacific**\n\nThese segments are explicitly listed in the \"Segment Operating Performance\" table, which details net sales for each region for fiscal years 2026, 2025, and 2024. The text further clarifies that while these segments offer similar hardware, software, and services, they are managed separately to align with customer locations, distribution partners, and unique market dynamics in each geographic region.",
+    "answer": "Based on the provided context from the Apple 10-K for fiscal year 2026, the company's reportable segments are:\n\n1.  **Americas**\n2.  **Europe**\n3.  **Greater China**\n4.  **Japan**\n5.  **Rest of Asia Pacific**\n\nThese segments are explicitly listed in the \"Segment Operating Performance\" table, which details net sales by reportable segment for 2026, 2025, and 2024. The text further clarifies that while these segments offer similar hardware, software, and services, they are managed separately to align with customer locations, distribution partners, and regional market dynamics.",
     "verdict": "supported",
     "reason": "The five geographic segments are listed exactly as the retrieved segment table lists them.",
     "retrieved_context_count": 4,
