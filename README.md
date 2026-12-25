@@ -179,20 +179,22 @@ On this corpus that gives 658 chunks against 691, and the statement tables now a
 
 The validator sends a question back to the reasoner when the answer does not look grounded, and the orchestrator used to loop retriever -> reasoner -> validator until the graph hit its recursion limit. Each round re-ran retrieval with the same sub-queries, so it got the same chunks back and could not change the answer, while it spent another model call per round and repeated the reasoning text in the output. It now retries once, and the retry widens the retrieval (`top_k + 5`) so the second pass actually brings back something new. The validator itself is unchanged.
 
+### Prompt budget: every retrieved chunk reaches the model
+
+`FinancialReasonerAgent.reason` used to truncate the retrieved chunks at 3,000 characters. With five chunks coming back and whole-table chunks being larger, only the first two reached the model, so an answer could say a figure was not stated while it sat in chunk three. The budget is now 14,000 characters, which covers every retrieved chunk at its normal size. Retrieval and the chunker are untouched.
+
 ### Result
 
-All 20 questions were answered and judged. 14 answers were fully supported by the chunks that answer retrieved, 1 was partly supported and 5 were not. Each answer was read against the chunks it retrieved, question by question.
+All 20 questions were answered and judged. 16 answers were fully supported by the chunks that answer retrieved and 4 were not. Each answer was read against the chunks it retrieved, question by question.
 
 | Question | What happened |
 | --- | --- |
-| f04 total gross margin | both percentages are right, but the answer credits the improvement to a different mix of services, which the retrieved text says about the Services margin, not the total |
-| f07 operating income | the 158,063 line was retrieved but sits in the third chunk, and the reasoner's 3000-character context window only fits the first two, so the answer says operating income is not stated |
-| f16 cash and cash equivalents | the 36,305 line was retrieved but sits in the third chunk, behind the same 3000-character window, so the answer says the line is not in the excerpt |
-| f17 non-current term debt | the 68,208 line was never retrieved; the answer derives about $68.7 billion from rounded figures instead |
+| f16 cash and cash equivalents | the 36,305 line was retrieved and reached the model, but the answer says the line is not in the excerpt and reports only the combined $136.9 billion figure, contradicting its own source |
+| f17 non-current term debt | the 68,208 line was never retrieved; the answer derives the non-current portion from rounded figures instead |
 | f18 purchases of property and equipment | the 9,041 investing line was never retrieved; the answer says it cannot be determined |
 | f19 total cost of sales | the statements-of-operations chunk carrying 245,232 was not retrieved; the answer says the figure is not available |
 
-Two of the five failures are not retrieval failures at all: f07 and f16 had the right chunk in hand and the prompt dropped it, because `FinancialReasonerAgent.reason` truncates the retrieved chunks at 3,000 characters and the new table chunks are larger, so only two of the five retrieved chunks reach the model. That is the next thing to fix: raise the context budget so every retrieved chunk is in front of the model, then measure again. It has not been measured yet, and it is not counted above.
+Three of the four are retrieval misses on the balance sheet and the cash-flow statement: those tables are longer than the whole-table limit, so they still split, and the half carrying the line loses to prose about the same subject. f16 is different: the chunk was retrieved and shown, and the model read the liquidity paragraph instead of the balance sheet.
 
 Per-question verdicts and the chunks behind them are in `data/eval/finrag_results_judged.json`; the raw run, including every chunk each answer retrieved, is in `data/eval/finrag_results.json`.
 
