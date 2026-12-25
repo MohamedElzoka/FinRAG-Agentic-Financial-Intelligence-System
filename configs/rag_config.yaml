@@ -14,6 +14,9 @@ chunking:
   chunk_size: 512
   chunk_overlap: 64
   separators: ["\n\n", "\n", ". ", " "]
+  # A statement table that fits in table_max_chars stays in one chunk; only
+  # longer tables are grouped by row, with the caption and header repeated.
+  table_max_chars: 2600
   table_chunk_chars: 1200
   table_min_rows: 3
 
